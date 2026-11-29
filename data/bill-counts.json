@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T17:52:11Z",
+  "generated_at": "2026-11-29T18:06:09Z",
   "source": "https://chihacknight.github.io/govbot/",
   "rows": [
     {
@@ -198,11 +198,6 @@
       "count": 304
     },
     {
-      "repo": "pa-legislation",
-      "state": "PA",
-      "count": 5290
-    },
-    {
       "repo": "ri-legislation",
       "state": "RI",
       "count": 3011
@@ -299,95 +294,95 @@
     },
     {
       "month": "2025-01",
-      "count": 23915
+      "count": 23347
     },
     {
       "month": "2025-02",
-      "count": 21652
+      "count": 21163
     },
     {
       "month": "2025-03",
-      "count": 10329
+      "count": 9744
     },
     {
       "month": "2025-04",
-      "count": 6041
+      "count": 5495
     },
     {
       "month": "2025-05",
-      "count": 3912
+      "count": 3597
     },
     {
       "month": "2025-06",
-      "count": 1957
+      "count": 1639
     },
     {
       "month": "2025-07",
-      "count": 689
+      "count": 528
     },
     {
       "month": "2025-08",
-      "count": 1242
+      "count": 1141
     },
     {
       "month": "2025-09",
-      "count": 1506
+      "count": 1335
     },
     {
       "month": "2025-10",
-      "count": 2167
+      "count": 1956
     },
     {
       "month": "2025-11",
-      "count": 1653
+      "count": 1555
     },
     {
       "month": "2025-12",
-      "count": 5439
+      "count": 5342
     },
     {
       "month": "2026-01",
-      "count": 31456
+      "count": 31304
     },
     {
       "month": "2026-02",
-      "count": 25173
+      "count": 25048
     },
     {
       "month": "2026-03",
-      "count": 10231
+      "count": 10008
     },
     {
       "month": "2026-04",
-      "count": 5656
+      "count": 5421
     },
     {
       "month": "2026-05",
-      "count": 4290
+      "count": 4087
     },
     {
       "month": "2026-06",
-      "count": 2263
+      "count": 2039
     },
     {
       "month": "2026-07",
-      "count": 593
+      "count": 527
     },
     {
       "month": "2026-08",
-      "count": 402
+      "count": 333
     },
     {
       "month": "2026-09",
-      "count": 962
+      "count": 801
     },
     {
       "month": "2026-10",
-      "count": 771
+      "count": 622
     },
     {
       "month": "2026-11",
-      "count": 416
+      "count": 393
     }
   ],
   "monthly_by_state": [
@@ -639,12 +634,6 @@
     },
     {
       "month": "2025-01",
-      "repo": "pa-legislation",
-      "state": "PA",
-      "count": 568
-    },
-    {
-      "month": "2025-01",
       "repo": "sc-legislation",
       "state": "SC",
       "count": 367
@@ -801,12 +790,6 @@
     },
     {
       "month": "2025-02",
-      "repo": "pa-legislation",
-      "state": "PA",
-      "count": 489
-    },
-    {
-      "month": "2025-02",
       "repo": "sc-legislation",
       "state": "SC",
       "count": 337
@@ -951,12 +934,6 @@
     },
     {
       "month": "2025-03",
-      "repo": "pa-legislation",
-      "state": "PA",
-      "count": 585
-    },
-    {
-      "month": "2025-03",
       "repo": "sc-legislation",
       "state": "SC",
       "count": 265
@@ -1095,12 +1072,6 @@
     },
     {
       "month": "2025-04",
-      "repo": "pa-legislation",
-      "state": "PA",
-      "count": 546
-    },
-    {
-      "month": "2025-04",
       "repo": "sc-legislation",
       "state": "SC",
       "count": 317
@@ -1233,12 +1204,6 @@
     },
     {
       "month": "2025-05",
-      "repo": "pa-legislation",
-      "state": "PA",
-      "count": 315
-    },
-    {
-      "month": "2025-05",
       "repo": "sc-legislation",
       "state": "SC",
       "count": 148
@@ -1335,12 +1300,6 @@
     },
     {
       "month": "2025-06",
-      "repo": "pa-legislation",
-      "state": "PA",
-      "count": 318
-    },
-    {
-      "month": "2025-06",
       "repo": "tn-legislation",
       "state": "TN",
       "count": 3
@@ -1431,12 +1390,6 @@
     },
     {
       "month": "2025-07",
-      "repo": "pa-legislation",
-      "state": "PA",
-      "count": 161
-    },
-    {
-      "month": "2025-07",
       "repo": "vi-legislation",
       "state": "VI",
       "count": 8
@@ -1512,12 +1465,6 @@
       "repo": "oh-legislation",
       "state": "OH",
       "count": 57
-    },
-    {
-      "month": "2025-08",
-      "repo": "pa-legislation",
-      "state": "PA",
-      "count": 101
     },
     {
       "month": "2025-08",
@@ -1617,12 +1564,6 @@
     },
     {
       "month": "2025-09",
-      "repo": "pa-legislation",
-      "state": "PA",
-      "count": 171
-    },
-    {
-      "month": "2025-09",
       "repo": "tn-legislation",
       "state": "TN",
       "count": 3
@@ -1704,12 +1645,6 @@
       "repo": "oh-legislation",
       "state": "OH",
       "count": 165
-    },
-    {
-      "month": "2025-10",
-      "repo": "pa-legislation",
-      "state": "PA",
-      "count": 211
     },
     {
       "month": "2025-10",
@@ -1821,12 +1756,6 @@
     },
     {
       "month": "2025-11",
-      "repo": "pa-legislation",
-      "state": "PA",
-      "count": 98
-    },
-    {
-      "month": "2025-11",
       "repo": "tn-legislation",
       "state": "TN",
       "count": 11
@@ -1926,12 +1855,6 @@
       "repo": "oh-legislation",
       "state": "OH",
       "count": 62
-    },
-    {
-      "month": "2025-12",
-      "repo": "pa-legislation",
-      "state": "PA",
-      "count": 97
     },
     {
       "month": "2025-12",
@@ -2154,12 +2077,6 @@
       "repo": "oh-legislation",
       "state": "OH",
       "count": 54
-    },
-    {
-      "month": "2026-01",
-      "repo": "pa-legislation",
-      "state": "PA",
-      "count": 152
     },
     {
       "month": "2026-01",
@@ -2415,12 +2332,6 @@
     },
     {
       "month": "2026-02",
-      "repo": "pa-legislation",
-      "state": "PA",
-      "count": 125
-    },
-    {
-      "month": "2026-02",
       "repo": "ri-legislation",
       "state": "RI",
       "count": 1082
@@ -2655,12 +2566,6 @@
     },
     {
       "month": "2026-03",
-      "repo": "pa-legislation",
-      "state": "PA",
-      "count": 223
-    },
-    {
-      "month": "2026-03",
       "repo": "ri-legislation",
       "state": "RI",
       "count": 581
@@ -2877,12 +2782,6 @@
     },
     {
       "month": "2026-04",
-      "repo": "pa-legislation",
-      "state": "PA",
-      "count": 235
-    },
-    {
-      "month": "2026-04",
       "repo": "ri-legislation",
       "state": "RI",
       "count": 180
@@ -3039,12 +2938,6 @@
     },
     {
       "month": "2026-05",
-      "repo": "pa-legislation",
-      "state": "PA",
-      "count": 203
-    },
-    {
-      "month": "2026-05",
       "repo": "ri-legislation",
       "state": "RI",
       "count": 204
@@ -3171,12 +3064,6 @@
     },
     {
       "month": "2026-06",
-      "repo": "pa-legislation",
-      "state": "PA",
-      "count": 224
-    },
-    {
-      "month": "2026-06",
       "repo": "ri-legislation",
       "state": "RI",
       "count": 70
@@ -3260,12 +3147,6 @@
       "count": 74
     },
     {
-      "month": "2026-07",
-      "repo": "pa-legislation",
-      "state": "PA",
-      "count": 66
-    },
-    {
       "month": "2026-08",
       "repo": "ca-legislation",
       "state": "CA",
@@ -3312,12 +3193,6 @@
       "repo": "oh-legislation",
       "state": "OH",
       "count": 42
-    },
-    {
-      "month": "2026-08",
-      "repo": "pa-legislation",
-      "state": "PA",
-      "count": 69
     },
     {
       "month": "2026-08",
@@ -3381,12 +3256,6 @@
     },
     {
       "month": "2026-09",
-      "repo": "pa-legislation",
-      "state": "PA",
-      "count": 161
-    },
-    {
-      "month": "2026-09",
       "repo": "sc-legislation",
       "state": "SC",
       "count": 3
@@ -3422,12 +3291,6 @@
       "count": 42
     },
     {
-      "month": "2026-10",
-      "repo": "pa-legislation",
-      "state": "PA",
-      "count": 149
-    },
-    {
       "month": "2026-11",
       "repo": "dc-legislation",
       "state": "DC",
@@ -3456,12 +3319,6 @@
       "repo": "oh-legislation",
       "state": "OH",
       "count": 72
-    },
-    {
-      "month": "2026-11",
-      "repo": "pa-legislation",
-      "state": "PA",
-      "count": 23
     }
   ],
   "trending_subjects": [
