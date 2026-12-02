@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T22:56:39Z",
+  "generated_at": "2026-12-02T07:13:01Z",
   "source": "https://chihacknight.github.io/govbot/",
   "rows": [
     {
@@ -115,7 +115,7 @@
     {
       "repo": "mi-legislation",
       "state": "MI",
-      "count": 4312
+      "count": 4321
     },
     {
       "repo": "mn-legislation",
@@ -165,7 +165,7 @@
     {
       "repo": "nj-legislation",
       "state": "NJ",
-      "count": 11575
+      "count": 11617
     },
     {
       "repo": "nm-legislation",
@@ -185,7 +185,7 @@
     {
       "repo": "oh-legislation",
       "state": "OH",
-      "count": 2688
+      "count": 2691
     },
     {
       "repo": "ok-legislation",
@@ -198,9 +198,9 @@
       "count": 304
     },
     {
-      "repo": "pr-legislation",
-      "state": "PR",
-      "count": 5569
+      "repo": "pa-legislation",
+      "state": "PA",
+      "count": 5290
     },
     {
       "repo": "ri-legislation",
@@ -270,23 +270,7 @@
   ],
   "monthly_totals": [
     {
-      "month": "2005-01",
-      "count": 1
-    },
-    {
       "month": "2015-11",
-      "count": 1
-    },
-    {
-      "month": "2021-02",
-      "count": 1
-    },
-    {
-      "month": "2021-10",
-      "count": 1
-    },
-    {
-      "month": "2024-02",
       "count": 1
     },
     {
@@ -315,126 +299,106 @@
     },
     {
       "month": "2025-01",
-      "count": 24212
+      "count": 23915
     },
     {
       "month": "2025-02",
-      "count": 21506
+      "count": 21652
     },
     {
       "month": "2025-03",
-      "count": 10096
+      "count": 10329
     },
     {
       "month": "2025-04",
-      "count": 5881
+      "count": 6041
     },
     {
       "month": "2025-05",
-      "count": 3989
+      "count": 3912
     },
     {
       "month": "2025-06",
-      "count": 1832
+      "count": 1957
     },
     {
       "month": "2025-07",
-      "count": 551
+      "count": 689
     },
     {
       "month": "2025-08",
-      "count": 1431
+      "count": 1242
     },
     {
       "month": "2025-09",
-      "count": 1568
+      "count": 1506
     },
     {
       "month": "2025-10",
-      "count": 2244
+      "count": 2167
     },
     {
       "month": "2025-11",
-      "count": 1667
+      "count": 1653
     },
     {
       "month": "2025-12",
-      "count": 5438
+      "count": 5439
     },
     {
       "month": "2026-01",
-      "count": 31689
+      "count": 31456
     },
     {
       "month": "2026-02",
-      "count": 25340
+      "count": 25173
     },
     {
       "month": "2026-03",
-      "count": 10213
+      "count": 10231
     },
     {
       "month": "2026-04",
-      "count": 5587
+      "count": 5656
     },
     {
       "month": "2026-05",
-      "count": 4329
+      "count": 4290
     },
     {
       "month": "2026-06",
-      "count": 2276
+      "count": 2263
     },
     {
       "month": "2026-07",
-      "count": 553
+      "count": 593
     },
     {
       "month": "2026-08",
-      "count": 588
+      "count": 402
     },
     {
       "month": "2026-09",
-      "count": 985
+      "count": 962
     },
     {
       "month": "2026-10",
-      "count": 622
+      "count": 771
     },
     {
       "month": "2026-11",
-      "count": 393
+      "count": 465
+    },
+    {
+      "month": "2026-12",
+      "count": 11
     }
   ],
   "monthly_by_state": [
     {
-      "month": "2005-01",
-      "repo": "pr-legislation",
-      "state": "PR",
-      "count": 1
-    },
-    {
       "month": "2015-11",
       "repo": "mp-legislation",
       "state": "MP",
-      "count": 1
-    },
-    {
-      "month": "2021-02",
-      "repo": "pr-legislation",
-      "state": "PR",
-      "count": 1
-    },
-    {
-      "month": "2021-10",
-      "repo": "pr-legislation",
-      "state": "PR",
-      "count": 1
-    },
-    {
-      "month": "2024-02",
-      "repo": "pr-legislation",
-      "state": "PR",
       "count": 1
     },
     {
@@ -679,9 +643,9 @@
     },
     {
       "month": "2025-01",
-      "repo": "pr-legislation",
-      "state": "PR",
-      "count": 865
+      "repo": "pa-legislation",
+      "state": "PA",
+      "count": 568
     },
     {
       "month": "2025-01",
@@ -841,9 +805,9 @@
     },
     {
       "month": "2025-02",
-      "repo": "pr-legislation",
-      "state": "PR",
-      "count": 343
+      "repo": "pa-legislation",
+      "state": "PA",
+      "count": 489
     },
     {
       "month": "2025-02",
@@ -991,9 +955,9 @@
     },
     {
       "month": "2025-03",
-      "repo": "pr-legislation",
-      "state": "PR",
-      "count": 352
+      "repo": "pa-legislation",
+      "state": "PA",
+      "count": 585
     },
     {
       "month": "2025-03",
@@ -1135,9 +1099,9 @@
     },
     {
       "month": "2025-04",
-      "repo": "pr-legislation",
-      "state": "PR",
-      "count": 386
+      "repo": "pa-legislation",
+      "state": "PA",
+      "count": 546
     },
     {
       "month": "2025-04",
@@ -1273,9 +1237,9 @@
     },
     {
       "month": "2025-05",
-      "repo": "pr-legislation",
-      "state": "PR",
-      "count": 392
+      "repo": "pa-legislation",
+      "state": "PA",
+      "count": 315
     },
     {
       "month": "2025-05",
@@ -1375,9 +1339,9 @@
     },
     {
       "month": "2025-06",
-      "repo": "pr-legislation",
-      "state": "PR",
-      "count": 193
+      "repo": "pa-legislation",
+      "state": "PA",
+      "count": 318
     },
     {
       "month": "2025-06",
@@ -1471,9 +1435,9 @@
     },
     {
       "month": "2025-07",
-      "repo": "pr-legislation",
-      "state": "PR",
-      "count": 23
+      "repo": "pa-legislation",
+      "state": "PA",
+      "count": 161
     },
     {
       "month": "2025-07",
@@ -1555,9 +1519,9 @@
     },
     {
       "month": "2025-08",
-      "repo": "pr-legislation",
-      "state": "PR",
-      "count": 290
+      "repo": "pa-legislation",
+      "state": "PA",
+      "count": 101
     },
     {
       "month": "2025-08",
@@ -1657,9 +1621,9 @@
     },
     {
       "month": "2025-09",
-      "repo": "pr-legislation",
-      "state": "PR",
-      "count": 233
+      "repo": "pa-legislation",
+      "state": "PA",
+      "count": 171
     },
     {
       "month": "2025-09",
@@ -1747,9 +1711,9 @@
     },
     {
       "month": "2025-10",
-      "repo": "pr-legislation",
-      "state": "PR",
-      "count": 288
+      "repo": "pa-legislation",
+      "state": "PA",
+      "count": 211
     },
     {
       "month": "2025-10",
@@ -1861,9 +1825,9 @@
     },
     {
       "month": "2025-11",
-      "repo": "pr-legislation",
-      "state": "PR",
-      "count": 112
+      "repo": "pa-legislation",
+      "state": "PA",
+      "count": 98
     },
     {
       "month": "2025-11",
@@ -1969,9 +1933,9 @@
     },
     {
       "month": "2025-12",
-      "repo": "pr-legislation",
-      "state": "PR",
-      "count": 96
+      "repo": "pa-legislation",
+      "state": "PA",
+      "count": 97
     },
     {
       "month": "2025-12",
@@ -2197,9 +2161,9 @@
     },
     {
       "month": "2026-01",
-      "repo": "pr-legislation",
-      "state": "PR",
-      "count": 385
+      "repo": "pa-legislation",
+      "state": "PA",
+      "count": 152
     },
     {
       "month": "2026-01",
@@ -2455,9 +2419,9 @@
     },
     {
       "month": "2026-02",
-      "repo": "pr-legislation",
-      "state": "PR",
-      "count": 292
+      "repo": "pa-legislation",
+      "state": "PA",
+      "count": 125
     },
     {
       "month": "2026-02",
@@ -2695,9 +2659,9 @@
     },
     {
       "month": "2026-03",
-      "repo": "pr-legislation",
-      "state": "PR",
-      "count": 205
+      "repo": "pa-legislation",
+      "state": "PA",
+      "count": 223
     },
     {
       "month": "2026-03",
@@ -2917,9 +2881,9 @@
     },
     {
       "month": "2026-04",
-      "repo": "pr-legislation",
-      "state": "PR",
-      "count": 166
+      "repo": "pa-legislation",
+      "state": "PA",
+      "count": 235
     },
     {
       "month": "2026-04",
@@ -3079,9 +3043,9 @@
     },
     {
       "month": "2026-05",
-      "repo": "pr-legislation",
-      "state": "PR",
-      "count": 242
+      "repo": "pa-legislation",
+      "state": "PA",
+      "count": 203
     },
     {
       "month": "2026-05",
@@ -3211,9 +3175,9 @@
     },
     {
       "month": "2026-06",
-      "repo": "pr-legislation",
-      "state": "PR",
-      "count": 237
+      "repo": "pa-legislation",
+      "state": "PA",
+      "count": 224
     },
     {
       "month": "2026-06",
@@ -3301,9 +3265,9 @@
     },
     {
       "month": "2026-07",
-      "repo": "pr-legislation",
-      "state": "PR",
-      "count": 26
+      "repo": "pa-legislation",
+      "state": "PA",
+      "count": 66
     },
     {
       "month": "2026-08",
@@ -3355,9 +3319,9 @@
     },
     {
       "month": "2026-08",
-      "repo": "pr-legislation",
-      "state": "PR",
-      "count": 255
+      "repo": "pa-legislation",
+      "state": "PA",
+      "count": 69
     },
     {
       "month": "2026-08",
@@ -3421,9 +3385,9 @@
     },
     {
       "month": "2026-09",
-      "repo": "pr-legislation",
-      "state": "PR",
-      "count": 184
+      "repo": "pa-legislation",
+      "state": "PA",
+      "count": 161
     },
     {
       "month": "2026-09",
@@ -3462,6 +3426,12 @@
       "count": 42
     },
     {
+      "month": "2026-10",
+      "repo": "pa-legislation",
+      "state": "PA",
+      "count": 149
+    },
+    {
       "month": "2026-11",
       "repo": "dc-legislation",
       "state": "DC",
@@ -3483,13 +3453,31 @@
       "month": "2026-11",
       "repo": "nj-legislation",
       "state": "NJ",
-      "count": 198
+      "count": 247
     },
     {
       "month": "2026-11",
       "repo": "oh-legislation",
       "state": "OH",
       "count": 72
+    },
+    {
+      "month": "2026-11",
+      "repo": "pa-legislation",
+      "state": "PA",
+      "count": 23
+    },
+    {
+      "month": "2026-12",
+      "repo": "mi-legislation",
+      "state": "MI",
+      "count": 9
+    },
+    {
+      "month": "2026-12",
+      "repo": "oh-legislation",
+      "state": "OH",
+      "count": 2
     }
   ],
   "trending_subjects": [
@@ -252876,7 +252864,7 @@
     {
       "month": "2026-11",
       "subject": "ALCOHOLIC BE",
-      "count": 2
+      "count": 3
     },
     {
       "month": "2026-11",
@@ -252891,12 +252879,12 @@
     {
       "month": "2026-11",
       "subject": "AUTH - STATE",
-      "count": 1
+      "count": 2
     },
     {
       "month": "2026-11",
       "subject": "AVIATION",
-      "count": 1
+      "count": 2
     },
     {
       "month": "2026-11",
@@ -252915,6 +252903,11 @@
     },
     {
       "month": "2026-11",
+      "subject": "BEACHES",
+      "count": 1
+    },
+    {
+      "month": "2026-11",
       "subject": "BUS TAXES",
       "count": 5
     },
@@ -252925,8 +252918,13 @@
     },
     {
       "month": "2026-11",
-      "subject": "CHILDREN",
+      "subject": "CHARITIES",
       "count": 1
+    },
+    {
+      "month": "2026-11",
+      "subject": "CHILDREN",
+      "count": 2
     },
     {
       "month": "2026-11",
@@ -252955,6 +252953,11 @@
     },
     {
       "month": "2026-11",
+      "subject": "CONSERVATION",
+      "count": 1
+    },
+    {
+      "month": "2026-11",
       "subject": "CONSTITUTION",
       "count": 2
     },
@@ -252966,7 +252969,7 @@
     {
       "month": "2026-11",
       "subject": "CONSUMER PRO",
-      "count": 3
+      "count": 4
     },
     {
       "month": "2026-11",
@@ -252981,17 +252984,17 @@
     {
       "month": "2026-11",
       "subject": "CRIM PROCED",
-      "count": 5
+      "count": 8
     },
     {
       "month": "2026-11",
       "subject": "CRIME VICTIM",
-      "count": 2
+      "count": 5
     },
     {
       "month": "2026-11",
       "subject": "CRIMES",
-      "count": 7
+      "count": 12
     },
     {
       "month": "2026-11",
@@ -253146,7 +253149,7 @@
     {
       "month": "2026-11",
       "subject": "DISABLED",
-      "count": 3
+      "count": 4
     },
     {
       "month": "2026-11",
@@ -253176,7 +253179,7 @@
     {
       "month": "2026-11",
       "subject": "ELECTIONS",
-      "count": 9
+      "count": 10
     },
     {
       "month": "2026-11",
@@ -253191,7 +253194,7 @@
     {
       "month": "2026-11",
       "subject": "ENVIRONMENT",
-      "count": 1
+      "count": 4
     },
     {
       "month": "2026-11",
@@ -253291,7 +253294,7 @@
     {
       "month": "2026-11",
       "subject": "FOOD",
-      "count": 3
+      "count": 4
     },
     {
       "month": "2026-11",
@@ -253326,7 +253329,7 @@
     {
       "month": "2026-11",
       "subject": "HEALTH",
-      "count": 9
+      "count": 11
     },
     {
       "month": "2026-11",
@@ -253346,16 +253349,21 @@
     {
       "month": "2026-11",
       "subject": "HIGHER ED",
-      "count": 6
+      "count": 10
     },
     {
       "month": "2026-11",
       "subject": "HIGHWAYS",
-      "count": 1
+      "count": 2
     },
     {
       "month": "2026-11",
       "subject": "HOTELS",
+      "count": 1
+    },
+    {
+      "month": "2026-11",
+      "subject": "HOUSING",
       "count": 1
     },
     {
@@ -253366,7 +253374,7 @@
     {
       "month": "2026-11",
       "subject": "HUMAN SVCS",
-      "count": 10
+      "count": 14
     },
     {
       "month": "2026-11",
@@ -253446,12 +253454,12 @@
     {
       "month": "2026-11",
       "subject": "IMMIGRATION",
-      "count": 1
+      "count": 2
     },
     {
       "month": "2026-11",
       "subject": "INCOME TAX",
-      "count": 7
+      "count": 8
     },
     {
       "month": "2026-11",
@@ -253501,7 +253509,7 @@
     {
       "month": "2026-11",
       "subject": "JUDICIARY",
-      "count": 5
+      "count": 7
     },
     {
       "month": "2026-11",
@@ -253516,12 +253524,12 @@
     {
       "month": "2026-11",
       "subject": "LAND USE",
-      "count": 1
+      "count": 3
     },
     {
       "month": "2026-11",
       "subject": "LANDLORD",
-      "count": 2
+      "count": 3
     },
     {
       "month": "2026-11",
@@ -253531,7 +253539,7 @@
     {
       "month": "2026-11",
       "subject": "LOC GOVT",
-      "count": 11
+      "count": 13
     },
     {
       "month": "2026-11",
@@ -253586,7 +253594,7 @@
     {
       "month": "2026-11",
       "subject": "MEMORIALIZAT",
-      "count": 3
+      "count": 4
     },
     {
       "month": "2026-11",
@@ -253651,7 +253659,7 @@
     {
       "month": "2026-11",
       "subject": "OPEN SPACE",
-      "count": 1
+      "count": 4
     },
     {
       "month": "2026-11",
@@ -253675,7 +253683,17 @@
     },
     {
       "month": "2026-11",
+      "subject": "PENSIONS POL",
+      "count": 2
+    },
+    {
+      "month": "2026-11",
       "subject": "PENSIONS PUB",
+      "count": 2
+    },
+    {
+      "month": "2026-11",
+      "subject": "PENSIONS TEA",
       "count": 1
     },
     {
@@ -253686,7 +253704,7 @@
     {
       "month": "2026-11",
       "subject": "POLICE",
-      "count": 5
+      "count": 6
     },
     {
       "month": "2026-11",
@@ -253706,7 +253724,7 @@
     {
       "month": "2026-11",
       "subject": "PROPERTY",
-      "count": 1
+      "count": 3
     },
     {
       "month": "2026-11",
@@ -253731,7 +253749,7 @@
     {
       "month": "2026-11",
       "subject": "PUB SAFETY",
-      "count": 7
+      "count": 8
     },
     {
       "month": "2026-11",
@@ -253791,12 +253809,12 @@
     {
       "month": "2026-11",
       "subject": "SCH BOARDS",
-      "count": 14
+      "count": 19
     },
     {
       "month": "2026-11",
       "subject": "SCI AND TECH",
-      "count": 5
+      "count": 6
     },
     {
       "month": "2026-11",
@@ -253811,12 +253829,12 @@
     {
       "month": "2026-11",
       "subject": "STATE GOVT",
-      "count": 6
+      "count": 8
     },
     {
       "month": "2026-11",
       "subject": "SUPPL APPROP",
-      "count": 1
+      "count": 2
     },
     {
       "month": "2026-11",
@@ -253896,12 +253914,12 @@
     {
       "month": "2026-11",
       "subject": "TAXATION",
-      "count": 4
+      "count": 5
     },
     {
       "month": "2026-11",
       "subject": "TEACHERS",
-      "count": 1
+      "count": 2
     },
     {
       "month": "2026-11",
@@ -253956,7 +253974,7 @@
     {
       "month": "2026-11",
       "subject": "VETERANS",
-      "count": 7
+      "count": 8
     },
     {
       "month": "2026-11",
@@ -253971,7 +253989,7 @@
     {
       "month": "2026-11",
       "subject": "WATER SUPPLY",
-      "count": 3
+      "count": 4
     },
     {
       "month": "2026-11",
