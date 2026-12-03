@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T07:13:01Z",
+  "generated_at": "2026-12-03T11:56:25Z",
   "source": "https://chihacknight.github.io/govbot/",
   "rows": [
     {
@@ -115,7 +115,7 @@
     {
       "repo": "mi-legislation",
       "state": "MI",
-      "count": 4321
+      "count": 4334
     },
     {
       "repo": "mn-legislation",
@@ -130,7 +130,7 @@
     {
       "repo": "mp-legislation",
       "state": "MP",
-      "count": 361
+      "count": 366
     },
     {
       "repo": "ms-legislation",
@@ -185,7 +185,7 @@
     {
       "repo": "oh-legislation",
       "state": "OH",
-      "count": 2691
+      "count": 2693
     },
     {
       "repo": "ok-legislation",
@@ -226,6 +226,11 @@
       "repo": "tx-legislation",
       "state": "TX",
       "count": 692
+    },
+    {
+      "repo": "usa-legislation",
+      "state": "USA",
+      "count": 20268
     },
     {
       "repo": "ut-legislation",
@@ -299,99 +304,99 @@
     },
     {
       "month": "2025-01",
-      "count": 23915
+      "count": 25332
     },
     {
       "month": "2025-02",
-      "count": 21652
+      "count": 23171
     },
     {
       "month": "2025-03",
-      "count": 10329
+      "count": 11698
     },
     {
       "month": "2025-04",
-      "count": 6041
+      "count": 7123
     },
     {
       "month": "2025-05",
-      "count": 3912
+      "count": 4997
     },
     {
       "month": "2025-06",
-      "count": 1957
+      "count": 3035
     },
     {
       "month": "2025-07",
-      "count": 689
+      "count": 1810
     },
     {
       "month": "2025-08",
-      "count": 1242
+      "count": 1596
     },
     {
       "month": "2025-09",
-      "count": 1506
+      "count": 2584
     },
     {
       "month": "2025-10",
-      "count": 2167
+      "count": 2668
     },
     {
       "month": "2025-11",
-      "count": 1653
+      "count": 2379
     },
     {
       "month": "2025-12",
-      "count": 5439
+      "count": 6467
     },
     {
       "month": "2026-01",
-      "count": 31456
+      "count": 32098
     },
     {
       "month": "2026-02",
-      "count": 25173
+      "count": 25915
     },
     {
       "month": "2026-03",
-      "count": 10231
+      "count": 11149
     },
     {
       "month": "2026-04",
-      "count": 5656
+      "count": 6555
     },
     {
       "month": "2026-05",
-      "count": 4290
+      "count": 5035
     },
     {
       "month": "2026-06",
-      "count": 2263
+      "count": 3200
     },
     {
       "month": "2026-07",
-      "count": 593
+      "count": 1401
     },
     {
       "month": "2026-08",
-      "count": 402
+      "count": 844
     },
     {
       "month": "2026-09",
-      "count": 962
+      "count": 1901
     },
     {
       "month": "2026-10",
-      "count": 771
+      "count": 1158
     },
     {
       "month": "2026-11",
-      "count": 465
+      "count": 884
     },
     {
       "month": "2026-12",
-      "count": 11
+      "count": 56
     }
   ],
   "monthly_by_state": [
@@ -661,6 +666,12 @@
     },
     {
       "month": "2025-01",
+      "repo": "usa-legislation",
+      "state": "USA",
+      "count": 1417
+    },
+    {
+      "month": "2025-01",
       "repo": "vi-legislation",
       "state": "VI",
       "count": 82
@@ -823,6 +834,12 @@
     },
     {
       "month": "2025-02",
+      "repo": "usa-legislation",
+      "state": "USA",
+      "count": 1519
+    },
+    {
+      "month": "2025-02",
       "repo": "vi-legislation",
       "state": "VI",
       "count": 24
@@ -973,6 +990,12 @@
     },
     {
       "month": "2025-03",
+      "repo": "usa-legislation",
+      "state": "USA",
+      "count": 1369
+    },
+    {
+      "month": "2025-03",
       "repo": "vi-legislation",
       "state": "VI",
       "count": 9
@@ -1117,6 +1140,12 @@
     },
     {
       "month": "2025-04",
+      "repo": "usa-legislation",
+      "state": "USA",
+      "count": 1082
+    },
+    {
+      "month": "2025-04",
       "repo": "vi-legislation",
       "state": "VI",
       "count": 7
@@ -1249,6 +1278,12 @@
     },
     {
       "month": "2025-05",
+      "repo": "usa-legislation",
+      "state": "USA",
+      "count": 1085
+    },
+    {
+      "month": "2025-05",
       "repo": "vi-legislation",
       "state": "VI",
       "count": 9
@@ -1351,6 +1386,12 @@
     },
     {
       "month": "2025-06",
+      "repo": "usa-legislation",
+      "state": "USA",
+      "count": 1078
+    },
+    {
+      "month": "2025-06",
       "repo": "vi-legislation",
       "state": "VI",
       "count": 5
@@ -1438,6 +1479,12 @@
       "repo": "pa-legislation",
       "state": "PA",
       "count": 161
+    },
+    {
+      "month": "2025-07",
+      "repo": "usa-legislation",
+      "state": "USA",
+      "count": 1121
     },
     {
       "month": "2025-07",
@@ -1534,6 +1581,12 @@
       "repo": "tx-legislation",
       "state": "TX",
       "count": 614
+    },
+    {
+      "month": "2025-08",
+      "repo": "usa-legislation",
+      "state": "USA",
+      "count": 354
     },
     {
       "month": "2025-08",
@@ -1639,6 +1692,12 @@
     },
     {
       "month": "2025-09",
+      "repo": "usa-legislation",
+      "state": "USA",
+      "count": 1078
+    },
+    {
+      "month": "2025-09",
       "repo": "ut-legislation",
       "state": "UT",
       "count": 20
@@ -1720,6 +1779,12 @@
       "repo": "tn-legislation",
       "state": "TN",
       "count": 14
+    },
+    {
+      "month": "2025-10",
+      "repo": "usa-legislation",
+      "state": "USA",
+      "count": 501
     },
     {
       "month": "2025-10",
@@ -1834,6 +1899,12 @@
       "repo": "tn-legislation",
       "state": "TN",
       "count": 11
+    },
+    {
+      "month": "2025-11",
+      "repo": "usa-legislation",
+      "state": "USA",
+      "count": 726
     },
     {
       "month": "2025-11",
@@ -1954,6 +2025,12 @@
       "repo": "tn-legislation",
       "state": "TN",
       "count": 49
+    },
+    {
+      "month": "2025-12",
+      "repo": "usa-legislation",
+      "state": "USA",
+      "count": 1028
     },
     {
       "month": "2025-12",
@@ -2188,6 +2265,12 @@
       "repo": "tn-legislation",
       "state": "TN",
       "count": 1478
+    },
+    {
+      "month": "2026-01",
+      "repo": "usa-legislation",
+      "state": "USA",
+      "count": 642
     },
     {
       "month": "2026-01",
@@ -2449,6 +2532,12 @@
     },
     {
       "month": "2026-02",
+      "repo": "usa-legislation",
+      "state": "USA",
+      "count": 742
+    },
+    {
+      "month": "2026-02",
       "repo": "ut-legislation",
       "state": "UT",
       "count": 280
@@ -2689,6 +2778,12 @@
     },
     {
       "month": "2026-03",
+      "repo": "usa-legislation",
+      "state": "USA",
+      "count": 918
+    },
+    {
+      "month": "2026-03",
       "repo": "ut-legislation",
       "state": "UT",
       "count": 9
@@ -2905,6 +3000,12 @@
     },
     {
       "month": "2026-04",
+      "repo": "usa-legislation",
+      "state": "USA",
+      "count": 899
+    },
+    {
+      "month": "2026-04",
       "repo": "va-legislation",
       "state": "VA",
       "count": 91
@@ -3061,6 +3162,12 @@
     },
     {
       "month": "2026-05",
+      "repo": "usa-legislation",
+      "state": "USA",
+      "count": 745
+    },
+    {
+      "month": "2026-05",
       "repo": "va-legislation",
       "state": "VA",
       "count": 8
@@ -3193,6 +3300,12 @@
     },
     {
       "month": "2026-06",
+      "repo": "usa-legislation",
+      "state": "USA",
+      "count": 937
+    },
+    {
+      "month": "2026-06",
       "repo": "va-legislation",
       "state": "VA",
       "count": 199
@@ -3270,6 +3383,12 @@
       "count": 66
     },
     {
+      "month": "2026-07",
+      "repo": "usa-legislation",
+      "state": "USA",
+      "count": 808
+    },
+    {
       "month": "2026-08",
       "repo": "ca-legislation",
       "state": "CA",
@@ -3328,6 +3447,12 @@
       "repo": "sc-legislation",
       "state": "SC",
       "count": 86
+    },
+    {
+      "month": "2026-08",
+      "repo": "usa-legislation",
+      "state": "USA",
+      "count": 442
     },
     {
       "month": "2026-09",
@@ -3396,6 +3521,12 @@
       "count": 3
     },
     {
+      "month": "2026-09",
+      "repo": "usa-legislation",
+      "state": "USA",
+      "count": 939
+    },
+    {
       "month": "2026-10",
       "repo": "dc-legislation",
       "state": "DC",
@@ -3411,7 +3542,7 @@
       "month": "2026-10",
       "repo": "mp-legislation",
       "state": "MP",
-      "count": 7
+      "count": 8
     },
     {
       "month": "2026-10",
@@ -3432,6 +3563,12 @@
       "count": 149
     },
     {
+      "month": "2026-10",
+      "repo": "usa-legislation",
+      "state": "USA",
+      "count": 386
+    },
+    {
       "month": "2026-11",
       "repo": "dc-legislation",
       "state": "DC",
@@ -3447,7 +3584,7 @@
       "month": "2026-11",
       "repo": "mp-legislation",
       "state": "MP",
-      "count": 3
+      "count": 4
     },
     {
       "month": "2026-11",
@@ -3468,16 +3605,28 @@
       "count": 23
     },
     {
+      "month": "2026-11",
+      "repo": "usa-legislation",
+      "state": "USA",
+      "count": 418
+    },
+    {
       "month": "2026-12",
       "repo": "mi-legislation",
       "state": "MI",
-      "count": 9
+      "count": 22
     },
     {
       "month": "2026-12",
       "repo": "oh-legislation",
       "state": "OH",
-      "count": 2
+      "count": 5
+    },
+    {
+      "month": "2026-12",
+      "repo": "usa-legislation",
+      "state": "USA",
+      "count": 29
     }
   ],
   "trending_subjects": [
@@ -253999,6 +254148,41 @@
     {
       "month": "2026-11",
       "subject": "Weapons: firearms",
+      "count": 1
+    },
+    {
+      "month": "2026-12",
+      "subject": "Health occupations: dietitians and nutritionists",
+      "count": 1
+    },
+    {
+      "month": "2026-12",
+      "subject": "Health occupations: pharmacists",
+      "count": 1
+    },
+    {
+      "month": "2026-12",
+      "subject": "Health: pharmaceuticals",
+      "count": 1
+    },
+    {
+      "month": "2026-12",
+      "subject": "Insurance: health insurers",
+      "count": 1
+    },
+    {
+      "month": "2026-12",
+      "subject": "Special Designations",
+      "count": 1
+    },
+    {
+      "month": "2026-12",
+      "subject": "State agencies (existing): licensing and regulatory affairs",
+      "count": 1
+    },
+    {
+      "month": "2026-12",
+      "subject": "State: interstate compacts and agreements",
       "count": 1
     }
   ]
