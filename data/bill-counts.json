@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T01:26:42Z",
+  "generated_at": "2026-12-14T01:17:33Z",
   "source": "https://chihacknight.github.io/govbot/",
   "rows": [
     {
@@ -158,6 +158,11 @@
       "count": 25503
     },
     {
+      "repo": "ok-legislation",
+      "state": "OK",
+      "count": 6006
+    },
+    {
       "repo": "or-legislation",
       "state": "OR",
       "count": 304
@@ -211,16 +216,6 @@
       "repo": "wi-legislation",
       "state": "WI",
       "count": 2751
-    },
-    {
-      "repo": "wv-legislation",
-      "state": "WV",
-      "count": 2975
-    },
-    {
-      "repo": "wy-legislation",
-      "state": "WY",
-      "count": 335
     }
   ],
   "monthly_totals": [
@@ -250,23 +245,23 @@
     },
     {
       "month": "2025-01",
-      "count": 22856
+      "count": 22857
     },
     {
       "month": "2025-02",
-      "count": 17435
+      "count": 20545
     },
     {
       "month": "2025-03",
-      "count": 9016
+      "count": 9104
     },
     {
       "month": "2025-04",
-      "count": 5030
+      "count": 5065
     },
     {
       "month": "2025-05",
-      "count": 3115
+      "count": 3132
     },
     {
       "month": "2025-06",
@@ -294,27 +289,27 @@
     },
     {
       "month": "2025-12",
-      "count": 4931
+      "count": 4870
     },
     {
       "month": "2026-01",
-      "count": 23572
+      "count": 21689
     },
     {
       "month": "2026-02",
-      "count": 20825
+      "count": 22174
     },
     {
       "month": "2026-03",
-      "count": 8656
+      "count": 8642
     },
     {
       "month": "2026-04",
-      "count": 4861
+      "count": 4907
     },
     {
       "month": "2026-05",
-      "count": 2910
+      "count": 2918
     },
     {
       "month": "2026-06",
@@ -522,6 +517,12 @@
     },
     {
       "month": "2025-01",
+      "repo": "ok-legislation",
+      "state": "OK",
+      "count": 2
+    },
+    {
+      "month": "2025-01",
       "repo": "sc-legislation",
       "state": "SC",
       "count": 367
@@ -549,12 +550,6 @@
       "repo": "wi-legislation",
       "state": "WI",
       "count": 15
-    },
-    {
-      "month": "2025-01",
-      "repo": "wv-legislation",
-      "state": "WV",
-      "count": 1
     },
     {
       "month": "2025-02",
@@ -639,6 +634,12 @@
       "repo": "ny-legislation",
       "state": "NY",
       "count": 3869
+    },
+    {
+      "month": "2025-02",
+      "repo": "ok-legislation",
+      "state": "OK",
+      "count": 3110
     },
     {
       "month": "2025-02",
@@ -750,6 +751,12 @@
     },
     {
       "month": "2025-03",
+      "repo": "ok-legislation",
+      "state": "OK",
+      "count": 88
+    },
+    {
+      "month": "2025-03",
       "repo": "sc-legislation",
       "state": "SC",
       "count": 265
@@ -852,6 +859,12 @@
     },
     {
       "month": "2025-04",
+      "repo": "ok-legislation",
+      "state": "OK",
+      "count": 35
+    },
+    {
+      "month": "2025-04",
       "repo": "sc-legislation",
       "state": "SC",
       "count": 317
@@ -945,6 +958,12 @@
       "repo": "ny-legislation",
       "state": "NY",
       "count": 1658
+    },
+    {
+      "month": "2025-05",
+      "repo": "ok-legislation",
+      "state": "OK",
+      "count": 17
     },
     {
       "month": "2025-05",
@@ -1457,12 +1476,6 @@
       "count": 245
     },
     {
-      "month": "2025-12",
-      "repo": "wy-legislation",
-      "state": "WY",
-      "count": 61
-    },
-    {
       "month": "2026-01",
       "repo": "ak-legislation",
       "state": "AK",
@@ -1655,18 +1668,6 @@
       "count": 316
     },
     {
-      "month": "2026-01",
-      "repo": "wv-legislation",
-      "state": "WV",
-      "count": 1801
-    },
-    {
-      "month": "2026-01",
-      "repo": "wy-legislation",
-      "state": "WY",
-      "count": 82
-    },
-    {
       "month": "2026-02",
       "repo": "ak-legislation",
       "state": "AK",
@@ -1818,6 +1819,12 @@
     },
     {
       "month": "2026-02",
+      "repo": "ok-legislation",
+      "state": "OK",
+      "count": 2669
+    },
+    {
+      "month": "2026-02",
       "repo": "or-legislation",
       "state": "OR",
       "count": 300
@@ -1869,18 +1876,6 @@
       "repo": "wi-legislation",
       "state": "WI",
       "count": 289
-    },
-    {
-      "month": "2026-02",
-      "repo": "wv-legislation",
-      "state": "WV",
-      "count": 1128
-    },
-    {
-      "month": "2026-02",
-      "repo": "wy-legislation",
-      "state": "WY",
-      "count": 192
     },
     {
       "month": "2026-03",
@@ -2016,6 +2011,12 @@
     },
     {
       "month": "2026-03",
+      "repo": "ok-legislation",
+      "state": "OK",
+      "count": 31
+    },
+    {
+      "month": "2026-03",
       "repo": "or-legislation",
       "state": "OR",
       "count": 4
@@ -2067,12 +2068,6 @@
       "repo": "wi-legislation",
       "state": "WI",
       "count": 275
-    },
-    {
-      "month": "2026-03",
-      "repo": "wv-legislation",
-      "state": "WV",
-      "count": 45
     },
     {
       "month": "2026-04",
@@ -2208,6 +2203,12 @@
     },
     {
       "month": "2026-04",
+      "repo": "ok-legislation",
+      "state": "OK",
+      "count": 46
+    },
+    {
+      "month": "2026-04",
       "repo": "ri-legislation",
       "state": "RI",
       "count": 180
@@ -2325,6 +2326,12 @@
       "repo": "ny-legislation",
       "state": "NY",
       "count": 1396
+    },
+    {
+      "month": "2026-05",
+      "repo": "ok-legislation",
+      "state": "OK",
+      "count": 8
     },
     {
       "month": "2026-05",
@@ -22283,7 +22290,7 @@
     {
       "month": "2025-01",
       "subject": "Human Services",
-      "count": 11
+      "count": 10
     },
     {
       "month": "2025-01",
@@ -119352,11 +119359,6 @@
     },
     {
       "month": "2026-01",
-      "subject": "Actions, Suits and Liens",
-      "count": 17
-    },
-    {
-      "month": "2026-01",
       "subject": "Active Intelligent Speed Assistance Systems",
       "count": 1
     },
@@ -120193,7 +120195,7 @@
     {
       "month": "2026-01",
       "subject": "Agriculture",
-      "count": 128
+      "count": 106
     },
     {
       "month": "2026-01",
@@ -120329,11 +120331,6 @@
       "month": "2026-01",
       "subject": "Alcoholic Beverages & Tobacco",
       "count": 3
-    },
-    {
-      "month": "2026-01",
-      "subject": "Alcoholic Liquors and Beers",
-      "count": 6
     },
     {
       "month": "2026-01",
@@ -120743,7 +120740,7 @@
     {
       "month": "2026-01",
       "subject": "Appropriations",
-      "count": 239
+      "count": 234
     },
     {
       "month": "2026-01",
@@ -121597,11 +121594,6 @@
     },
     {
       "month": "2026-01",
-      "subject": "Banking and Finance",
-      "count": 19
-    },
-    {
-      "month": "2026-01",
       "subject": "Banking and Financial Services",
       "count": 33
     },
@@ -122068,7 +122060,7 @@
     {
       "month": "2026-01",
       "subject": "Boards and Commissions",
-      "count": 45
+      "count": 14
     },
     {
       "month": "2026-01",
@@ -125263,7 +125255,7 @@
     {
       "month": "2026-01",
       "subject": "Compacts",
-      "count": 10
+      "count": 9
     },
     {
       "month": "2026-01",
@@ -125668,7 +125660,7 @@
     {
       "month": "2026-01",
       "subject": "Constitutional Amendments",
-      "count": 58
+      "count": 19
     },
     {
       "month": "2026-01",
@@ -125708,7 +125700,7 @@
     {
       "month": "2026-01",
       "subject": "Constitutional Officers",
-      "count": 11
+      "count": 9
     },
     {
       "month": "2026-01",
@@ -125818,7 +125810,7 @@
     {
       "month": "2026-01",
       "subject": "Consumer Protection",
-      "count": 119
+      "count": 98
     },
     {
       "month": "2026-01",
@@ -126118,7 +126110,7 @@
     {
       "month": "2026-01",
       "subject": "Corporations",
-      "count": 22
+      "count": 12
     },
     {
       "month": "2026-01",
@@ -126158,7 +126150,7 @@
     {
       "month": "2026-01",
       "subject": "Corrections",
-      "count": 83
+      "count": 66
     },
     {
       "month": "2026-01",
@@ -126238,7 +126230,7 @@
     {
       "month": "2026-01",
       "subject": "Counties",
-      "count": 259
+      "count": 222
     },
     {
       "month": "2026-01",
@@ -126394,11 +126386,6 @@
       "month": "2026-01",
       "subject": "County Officers",
       "count": 8
-    },
-    {
-      "month": "2026-01",
-      "subject": "County Officials",
-      "count": 11
     },
     {
       "month": "2026-01",
@@ -126568,7 +126555,7 @@
     {
       "month": "2026-01",
       "subject": "Courts",
-      "count": 110
+      "count": 72
     },
     {
       "month": "2026-01",
@@ -126673,7 +126660,7 @@
     {
       "month": "2026-01",
       "subject": "Crime",
-      "count": 128
+      "count": 6
     },
     {
       "month": "2026-01",
@@ -128763,7 +128750,7 @@
     {
       "month": "2026-01",
       "subject": "Domestic Relations",
-      "count": 35
+      "count": 23
     },
     {
       "month": "2026-01",
@@ -129498,7 +129485,7 @@
     {
       "month": "2026-01",
       "subject": "Economic Development",
-      "count": 107
+      "count": 75
     },
     {
       "month": "2026-01",
@@ -129544,16 +129531,6 @@
       "month": "2026-01",
       "subject": "Education & School Finance (Pre & K-12)",
       "count": 13
-    },
-    {
-      "month": "2026-01",
-      "subject": "Education (Higher)",
-      "count": 38
-    },
-    {
-      "month": "2026-01",
-      "subject": "Education (K12)",
-      "count": 189
     },
     {
       "month": "2026-01",
@@ -129763,7 +129740,7 @@
     {
       "month": "2026-01",
       "subject": "Elections",
-      "count": 207
+      "count": 150
     },
     {
       "month": "2026-01",
@@ -130353,7 +130330,7 @@
     {
       "month": "2026-01",
       "subject": "Energy",
-      "count": 107
+      "count": 97
     },
     {
       "month": "2026-01",
@@ -130433,7 +130410,7 @@
     {
       "month": "2026-01",
       "subject": "Environment",
-      "count": 48
+      "count": 27
     },
     {
       "month": "2026-01",
@@ -130607,13 +130584,8 @@
     },
     {
       "month": "2026-01",
-      "subject": "Estates and Trusts",
-      "count": 3
-    },
-    {
-      "month": "2026-01",
       "subject": "Ethics",
-      "count": 7
+      "count": 5
     },
     {
       "month": "2026-01",
@@ -131754,11 +131726,6 @@
       "month": "2026-01",
       "subject": "Finance Manager",
       "count": 1
-    },
-    {
-      "month": "2026-01",
-      "subject": "Finance and Administration",
-      "count": 27
     },
     {
       "month": "2026-01",
@@ -132999,11 +132966,6 @@
       "month": "2026-01",
       "subject": "Governor",
       "count": 42
-    },
-    {
-      "month": "2026-01",
-      "subject": "Governor -- Bills Requested By",
-      "count": 27
     },
     {
       "month": "2026-01",
@@ -134683,7 +134645,7 @@
     {
       "month": "2026-01",
       "subject": "Health",
-      "count": 169
+      "count": 40
     },
     {
       "month": "2026-01",
@@ -135658,12 +135620,12 @@
     {
       "month": "2026-01",
       "subject": "Human Rights",
-      "count": 15
+      "count": 1
     },
     {
       "month": "2026-01",
       "subject": "Human Services",
-      "count": 66
+      "count": 12
     },
     {
       "month": "2026-01",
@@ -136518,7 +136480,7 @@
     {
       "month": "2026-01",
       "subject": "Insurance",
-      "count": 245
+      "count": 205
     },
     {
       "month": "2026-01",
@@ -137208,7 +137170,7 @@
     {
       "month": "2026-01",
       "subject": "Juveniles",
-      "count": 49
+      "count": 4
     },
     {
       "month": "2026-01",
@@ -137753,7 +137715,7 @@
     {
       "month": "2026-01",
       "subject": "Labor",
-      "count": 28
+      "count": 11
     },
     {
       "month": "2026-01",
@@ -138092,11 +138054,6 @@
     },
     {
       "month": "2026-01",
-      "subject": "Legal Gaming",
-      "count": 2
-    },
-    {
-      "month": "2026-01",
       "subject": "Legal Personhood",
       "count": 1
     },
@@ -138198,17 +138155,12 @@
     {
       "month": "2026-01",
       "subject": "Legislature",
-      "count": 52
+      "count": 35
     },
     {
       "month": "2026-01",
       "subject": "Legislature and Statutes",
       "count": 8
-    },
-    {
-      "month": "2026-01",
-      "subject": "Legislature--Rule Making",
-      "count": 273
     },
     {
       "month": "2026-01",
@@ -138752,11 +138704,6 @@
     },
     {
       "month": "2026-01",
-      "subject": "Local and Special Laws",
-      "count": 6
-    },
-    {
-      "month": "2026-01",
       "subject": "LocalAgencyPublicConstructionAct",
       "count": 1
     },
@@ -139133,11 +139080,6 @@
     {
       "month": "2026-01",
       "subject": "Madison County",
-      "count": 1
-    },
-    {
-      "month": "2026-01",
-      "subject": "Magistrates",
       "count": 1
     },
     {
@@ -140107,11 +140049,6 @@
     },
     {
       "month": "2026-01",
-      "subject": "Military and Veterans",
-      "count": 16
-    },
-    {
-      "month": "2026-01",
       "subject": "Minerals",
       "count": 1
     },
@@ -140473,7 +140410,7 @@
     {
       "month": "2026-01",
       "subject": "Motor Vehicles",
-      "count": 177
+      "count": 131
     },
     {
       "month": "2026-01",
@@ -140538,7 +140475,7 @@
     {
       "month": "2026-01",
       "subject": "Municipalities",
-      "count": 92
+      "count": 59
     },
     {
       "month": "2026-01",
@@ -140813,7 +140750,7 @@
     {
       "month": "2026-01",
       "subject": "Natural Resources",
-      "count": 79
+      "count": 41
     },
     {
       "month": "2026-01",
@@ -144243,7 +144180,7 @@
     {
       "month": "2026-01",
       "subject": "Professions and Occupations",
-      "count": 52
+      "count": 24
     },
     {
       "month": "2026-01",
@@ -145078,7 +145015,7 @@
     {
       "month": "2026-01",
       "subject": "Public Safety",
-      "count": 153
+      "count": 75
     },
     {
       "month": "2026-01",
@@ -145143,7 +145080,7 @@
     {
       "month": "2026-01",
       "subject": "Public Service Commission",
-      "count": 39
+      "count": 5
     },
     {
       "month": "2026-01",
@@ -145972,11 +145909,6 @@
     },
     {
       "month": "2026-01",
-      "subject": "Real and Personal Property",
-      "count": 29
-    },
-    {
-      "month": "2026-01",
       "subject": "Realistic Digital Imitations",
       "count": 1
     },
@@ -146079,11 +146011,6 @@
       "month": "2026-01",
       "subject": "Records",
       "count": 1
-    },
-    {
-      "month": "2026-01",
-      "subject": "Records and Papers",
-      "count": 10
     },
     {
       "month": "2026-01",
@@ -146988,17 +146915,7 @@
     {
       "month": "2026-01",
       "subject": "Resolutions",
-      "count": 163
-    },
-    {
-      "month": "2026-01",
-      "subject": "Resolutions (Interim Study)",
-      "count": 1
-    },
-    {
-      "month": "2026-01",
-      "subject": "Resolutions (Naming)",
-      "count": 2
+      "count": 142
     },
     {
       "month": "2026-01",
@@ -147168,7 +147085,7 @@
     {
       "month": "2026-01",
       "subject": "Retirement",
-      "count": 54
+      "count": 28
     },
     {
       "month": "2026-01",
@@ -147412,11 +147329,6 @@
     },
     {
       "month": "2026-01",
-      "subject": "Roads and Transportation",
-      "count": 56
-    },
-    {
-      "month": "2026-01",
       "subject": "Roads/Highways",
       "count": 13
     },
@@ -147472,11 +147384,6 @@
     },
     {
       "month": "2026-01",
-      "subject": "Rule Making Authority",
-      "count": 2
-    },
-    {
-      "month": "2026-01",
       "subject": "Rulemaking",
       "count": 1
     },
@@ -147488,7 +147395,7 @@
     {
       "month": "2026-01",
       "subject": "Rules",
-      "count": 188
+      "count": 186
     },
     {
       "month": "2026-01",
@@ -148283,7 +148190,7 @@
     {
       "month": "2026-01",
       "subject": "Salaries",
-      "count": 12
+      "count": 7
     },
     {
       "month": "2026-01",
@@ -150117,11 +150024,6 @@
     },
     {
       "month": "2026-01",
-      "subject": "State Personnel",
-      "count": 16
-    },
-    {
-      "month": "2026-01",
       "subject": "State Pharmacy Benefit Manager Program",
       "count": 1
     },
@@ -151718,7 +151620,7 @@
     {
       "month": "2026-01",
       "subject": "Taxation",
-      "count": 336
+      "count": 188
     },
     {
       "month": "2026-01",
@@ -152918,7 +152820,7 @@
     {
       "month": "2026-01",
       "subject": "Unemployment Compensation",
-      "count": 9
+      "count": 7
     },
     {
       "month": "2026-01",
@@ -153018,7 +152920,7 @@
     {
       "month": "2026-01",
       "subject": "Uniform Laws",
-      "count": 9
+      "count": 5
     },
     {
       "month": "2026-01",
@@ -153323,7 +153225,7 @@
     {
       "month": "2026-01",
       "subject": "Utilities",
-      "count": 44
+      "count": 16
     },
     {
       "month": "2026-01",
@@ -154403,7 +154305,7 @@
     {
       "month": "2026-01",
       "subject": "Workers Compensation",
-      "count": 10
+      "count": 5
     },
     {
       "month": "2026-01",
@@ -160772,11 +160674,6 @@
     },
     {
       "month": "2026-02",
-      "subject": "Actions, Suits and Liens",
-      "count": 10
-    },
-    {
-      "month": "2026-02",
       "subject": "Active Transportation",
       "count": 1
     },
@@ -161143,7 +161040,7 @@
     {
       "month": "2026-02",
       "subject": "Agriculture",
-      "count": 88
+      "count": 70
     },
     {
       "month": "2026-02",
@@ -161254,11 +161151,6 @@
       "month": "2026-02",
       "subject": "Alcoholic Beverages & Tobacco",
       "count": 2
-    },
-    {
-      "month": "2026-02",
-      "subject": "Alcoholic Liquors and Beers",
-      "count": 10
     },
     {
       "month": "2026-02",
@@ -161443,7 +161335,7 @@
     {
       "month": "2026-02",
       "subject": "Appropriations",
-      "count": 678
+      "count": 676
     },
     {
       "month": "2026-02",
@@ -161962,11 +161854,6 @@
     },
     {
       "month": "2026-02",
-      "subject": "Banking and Finance",
-      "count": 4
-    },
-    {
-      "month": "2026-02",
       "subject": "BankingLaw",
       "count": 1
     },
@@ -162248,7 +162135,7 @@
     {
       "month": "2026-02",
       "subject": "Boards and Commissions",
-      "count": 38
+      "count": 18
     },
     {
       "month": "2026-02",
@@ -162303,7 +162190,7 @@
     {
       "month": "2026-02",
       "subject": "Bonds",
-      "count": 105
+      "count": 104
     },
     {
       "month": "2026-02",
@@ -164143,7 +164030,7 @@
     {
       "month": "2026-02",
       "subject": "Claims",
-      "count": 10
+      "count": 9
     },
     {
       "month": "2026-02",
@@ -164828,7 +164715,7 @@
     {
       "month": "2026-02",
       "subject": "Constitutional Amendments",
-      "count": 22
+      "count": 9
     },
     {
       "month": "2026-02",
@@ -164843,7 +164730,7 @@
     {
       "month": "2026-02",
       "subject": "Constitutional Officers",
-      "count": 18
+      "count": 11
     },
     {
       "month": "2026-02",
@@ -164898,7 +164785,7 @@
     {
       "month": "2026-02",
       "subject": "Consumer Protection",
-      "count": 71
+      "count": 60
     },
     {
       "month": "2026-02",
@@ -165128,7 +165015,7 @@
     {
       "month": "2026-02",
       "subject": "Corporations",
-      "count": 14
+      "count": 6
     },
     {
       "month": "2026-02",
@@ -165183,7 +165070,7 @@
     {
       "month": "2026-02",
       "subject": "Corrections",
-      "count": 16
+      "count": 3
     },
     {
       "month": "2026-02",
@@ -165238,7 +165125,7 @@
     {
       "month": "2026-02",
       "subject": "Counties",
-      "count": 109
+      "count": 74
     },
     {
       "month": "2026-02",
@@ -165294,11 +165181,6 @@
       "month": "2026-02",
       "subject": "County Officers",
       "count": 5
-    },
-    {
-      "month": "2026-02",
-      "subject": "County Officials",
-      "count": 9
     },
     {
       "month": "2026-02",
@@ -165428,7 +165310,7 @@
     {
       "month": "2026-02",
       "subject": "Courts",
-      "count": 111
+      "count": 70
     },
     {
       "month": "2026-02",
@@ -165539,11 +165421,6 @@
       "month": "2026-02",
       "subject": "Crematories",
       "count": 1
-    },
-    {
-      "month": "2026-02",
-      "subject": "Crime",
-      "count": 64
     },
     {
       "month": "2026-02",
@@ -166553,7 +166430,7 @@
     {
       "month": "2026-02",
       "subject": "Domestic Relations",
-      "count": 17
+      "count": 11
     },
     {
       "month": "2026-02",
@@ -167023,7 +166900,7 @@
     {
       "month": "2026-02",
       "subject": "Economic Development",
-      "count": 73
+      "count": 52
     },
     {
       "month": "2026-02",
@@ -167064,16 +166941,6 @@
       "month": "2026-02",
       "subject": "Education & School Finance (Pre & K-12)",
       "count": 20
-    },
-    {
-      "month": "2026-02",
-      "subject": "Education (Higher)",
-      "count": 19
-    },
-    {
-      "month": "2026-02",
-      "subject": "Education (K12)",
-      "count": 109
     },
     {
       "month": "2026-02",
@@ -167258,7 +167125,7 @@
     {
       "month": "2026-02",
       "subject": "Elections",
-      "count": 116
+      "count": 66
     },
     {
       "month": "2026-02",
@@ -167748,7 +167615,7 @@
     {
       "month": "2026-02",
       "subject": "Energy",
-      "count": 108
+      "count": 98
     },
     {
       "month": "2026-02",
@@ -167838,7 +167705,7 @@
     {
       "month": "2026-02",
       "subject": "Environment",
-      "count": 56
+      "count": 44
     },
     {
       "month": "2026-02",
@@ -167937,13 +167804,8 @@
     },
     {
       "month": "2026-02",
-      "subject": "Estates and Trusts",
-      "count": 2
-    },
-    {
-      "month": "2026-02",
       "subject": "Ethics",
-      "count": 11
+      "count": 10
     },
     {
       "month": "2026-02",
@@ -168413,7 +168275,7 @@
     {
       "month": "2026-02",
       "subject": "Finance and Administration",
-      "count": 26
+      "count": 2
     },
     {
       "month": "2026-02",
@@ -169342,11 +169204,6 @@
     },
     {
       "month": "2026-02",
-      "subject": "Governor -- Bills Requested By",
-      "count": 93
-    },
-    {
-      "month": "2026-02",
       "subject": "Governor \u2014 Legislation by request of",
       "count": 1
     },
@@ -169853,7 +169710,7 @@
     {
       "month": "2026-02",
       "subject": "Health",
-      "count": 149
+      "count": 35
     },
     {
       "month": "2026-02",
@@ -170638,7 +170495,7 @@
     {
       "month": "2026-02",
       "subject": "Human Rights",
-      "count": 15
+      "count": 3
     },
     {
       "month": "2026-02",
@@ -170653,7 +170510,7 @@
     {
       "month": "2026-02",
       "subject": "Human Services",
-      "count": 67
+      "count": 10
     },
     {
       "month": "2026-02",
@@ -171203,7 +171060,7 @@
     {
       "month": "2026-02",
       "subject": "Insurance",
-      "count": 116
+      "count": 89
     },
     {
       "month": "2026-02",
@@ -171793,7 +171650,7 @@
     {
       "month": "2026-02",
       "subject": "Juveniles",
-      "count": 28
+      "count": 12
     },
     {
       "month": "2026-02",
@@ -172108,7 +171965,7 @@
     {
       "month": "2026-02",
       "subject": "Labor",
-      "count": 6
+      "count": 1
     },
     {
       "month": "2026-02",
@@ -172377,11 +172234,6 @@
     },
     {
       "month": "2026-02",
-      "subject": "Legal Gaming",
-      "count": 5
-    },
-    {
-      "month": "2026-02",
       "subject": "Legal Proceedings",
       "count": 38
     },
@@ -172473,12 +172325,7 @@
     {
       "month": "2026-02",
       "subject": "Legislature",
-      "count": 47
-    },
-    {
-      "month": "2026-02",
-      "subject": "Legislature--Rule Making",
-      "count": 3
+      "count": 31
     },
     {
       "month": "2026-02",
@@ -172779,11 +172626,6 @@
       "month": "2026-02",
       "subject": "Local and Private Legislation",
       "count": 33
-    },
-    {
-      "month": "2026-02",
-      "subject": "Local and Special Laws",
-      "count": 2
     },
     {
       "month": "2026-02",
@@ -173149,11 +172991,6 @@
       "month": "2026-02",
       "subject": "Machinery sales tax",
       "count": 1
-    },
-    {
-      "month": "2026-02",
-      "subject": "Magistrates",
-      "count": 2
     },
     {
       "month": "2026-02",
@@ -173697,11 +173534,6 @@
     },
     {
       "month": "2026-02",
-      "subject": "Military and Veterans",
-      "count": 6
-    },
-    {
-      "month": "2026-02",
       "subject": "Military awards",
       "count": 2
     },
@@ -173973,7 +173805,7 @@
     {
       "month": "2026-02",
       "subject": "Motor Vehicles",
-      "count": 99
+      "count": 80
     },
     {
       "month": "2026-02",
@@ -174238,7 +174070,7 @@
     {
       "month": "2026-02",
       "subject": "Municipalities",
-      "count": 134
+      "count": 109
     },
     {
       "month": "2026-02",
@@ -174383,7 +174215,7 @@
     {
       "month": "2026-02",
       "subject": "Natural Resources",
-      "count": 43
+      "count": 22
     },
     {
       "month": "2026-02",
@@ -176498,7 +176330,7 @@
     {
       "month": "2026-02",
       "subject": "Professions and Occupations",
-      "count": 21
+      "count": 7
     },
     {
       "month": "2026-02",
@@ -176908,7 +176740,7 @@
     {
       "month": "2026-02",
       "subject": "Public Safety",
-      "count": 75
+      "count": 19
     },
     {
       "month": "2026-02",
@@ -176938,7 +176770,7 @@
     {
       "month": "2026-02",
       "subject": "Public Service Commission",
-      "count": 14
+      "count": 3
     },
     {
       "month": "2026-02",
@@ -177587,11 +177419,6 @@
     },
     {
       "month": "2026-02",
-      "subject": "Real and Personal Property",
-      "count": 26
-    },
-    {
-      "month": "2026-02",
       "subject": "Real estate",
       "count": 20
     },
@@ -177709,11 +177536,6 @@
       "month": "2026-02",
       "subject": "Records",
       "count": 11
-    },
-    {
-      "month": "2026-02",
-      "subject": "Records and Papers",
-      "count": 4
     },
     {
       "month": "2026-02",
@@ -178028,12 +177850,7 @@
     {
       "month": "2026-02",
       "subject": "Resolutions",
-      "count": 200
-    },
-    {
-      "month": "2026-02",
-      "subject": "Resolutions (Interim Study)",
-      "count": 5
+      "count": 183
     },
     {
       "month": "2026-02",
@@ -178108,7 +177925,7 @@
     {
       "month": "2026-02",
       "subject": "Retirement",
-      "count": 65
+      "count": 35
     },
     {
       "month": "2026-02",
@@ -178192,11 +178009,6 @@
     },
     {
       "month": "2026-02",
-      "subject": "Roads and Transportation",
-      "count": 24
-    },
-    {
-      "month": "2026-02",
       "subject": "Roads/Highways",
       "count": 3
     },
@@ -178228,7 +178040,7 @@
     {
       "month": "2026-02",
       "subject": "Rules",
-      "count": 98
+      "count": 97
     },
     {
       "month": "2026-02",
@@ -178584,11 +178396,6 @@
       "month": "2026-02",
       "subject": "Safety",
       "count": 30
-    },
-    {
-      "month": "2026-02",
-      "subject": "Salaries",
-      "count": 5
     },
     {
       "month": "2026-02",
@@ -179832,11 +179639,6 @@
     },
     {
       "month": "2026-02",
-      "subject": "State Personnel",
-      "count": 11
-    },
-    {
-      "month": "2026-02",
       "subject": "State Police",
       "count": 5
     },
@@ -180973,7 +180775,7 @@
     {
       "month": "2026-02",
       "subject": "Taxation",
-      "count": 226
+      "count": 153
     },
     {
       "month": "2026-02",
@@ -181813,7 +181615,7 @@
     {
       "month": "2026-02",
       "subject": "Unemployment Compensation",
-      "count": 6
+      "count": 5
     },
     {
       "month": "2026-02",
@@ -181863,7 +181665,7 @@
     {
       "month": "2026-02",
       "subject": "Uniform Laws",
-      "count": 7
+      "count": 5
     },
     {
       "month": "2026-02",
@@ -182033,7 +181835,7 @@
     {
       "month": "2026-02",
       "subject": "Utilities",
-      "count": 30
+      "count": 18
     },
     {
       "month": "2026-02",
@@ -183048,7 +182850,7 @@
     {
       "month": "2026-02",
       "subject": "Workers Compensation",
-      "count": 7
+      "count": 2
     },
     {
       "month": "2026-02",
@@ -196013,7 +195815,7 @@
     {
       "month": "2026-03",
       "subject": "Appropriations",
-      "count": 475
+      "count": 474
     },
     {
       "month": "2026-03",
@@ -198393,11 +198195,6 @@
     {
       "month": "2026-03",
       "subject": "Crenshaw County",
-      "count": 1
-    },
-    {
-      "month": "2026-03",
-      "subject": "Crime",
       "count": 1
     },
     {
@@ -206698,12 +206495,7 @@
     {
       "month": "2026-03",
       "subject": "Resolutions",
-      "count": 174
-    },
-    {
-      "month": "2026-03",
-      "subject": "Resolutions (Interim Study)",
-      "count": 12
+      "count": 170
     },
     {
       "month": "2026-03",
