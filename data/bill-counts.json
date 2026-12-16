@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T04:41:00Z",
+  "generated_at": "2026-12-16T19:45:03Z",
   "source": "https://chihacknight.github.io/govbot/",
   "rows": [
     {
@@ -158,14 +158,14 @@
       "count": 25503
     },
     {
+      "repo": "ok-legislation",
+      "state": "OK",
+      "count": 6006
+    },
+    {
       "repo": "or-legislation",
       "state": "OR",
       "count": 304
-    },
-    {
-      "repo": "pr-legislation",
-      "state": "PR",
-      "count": 5569
     },
     {
       "repo": "ri-legislation",
@@ -230,22 +230,6 @@
   ],
   "monthly_totals": [
     {
-      "month": "2005-01",
-      "count": 1
-    },
-    {
-      "month": "2021-02",
-      "count": 1
-    },
-    {
-      "month": "2021-10",
-      "count": 1
-    },
-    {
-      "month": "2024-02",
-      "count": 1
-    },
-    {
       "month": "2024-03",
       "count": 15
     },
@@ -271,114 +255,90 @@
     },
     {
       "month": "2025-01",
-      "count": 23721
+      "count": 22858
     },
     {
       "month": "2025-02",
-      "count": 17778
+      "count": 20545
     },
     {
       "month": "2025-03",
-      "count": 9368
+      "count": 9104
     },
     {
       "month": "2025-04",
-      "count": 5416
+      "count": 5065
     },
     {
       "month": "2025-05",
-      "count": 3507
+      "count": 3132
     },
     {
       "month": "2025-06",
-      "count": 1215
+      "count": 1022
     },
     {
       "month": "2025-07",
-      "count": 273
+      "count": 250
     },
     {
       "month": "2025-08",
-      "count": 1244
+      "count": 954
     },
     {
       "month": "2025-09",
-      "count": 981
+      "count": 748
     },
     {
       "month": "2025-10",
-      "count": 1658
+      "count": 1370
     },
     {
       "month": "2025-11",
-      "count": 1258
+      "count": 1146
     },
     {
       "month": "2025-12",
-      "count": 5027
+      "count": 4931
     },
     {
       "month": "2026-01",
-      "count": 23957
+      "count": 23572
     },
     {
       "month": "2026-02",
-      "count": 21117
+      "count": 23494
     },
     {
       "month": "2026-03",
-      "count": 8861
+      "count": 8687
     },
     {
       "month": "2026-04",
-      "count": 5027
+      "count": 4907
     },
     {
       "month": "2026-05",
-      "count": 3152
+      "count": 2918
     },
     {
       "month": "2026-06",
-      "count": 1489
+      "count": 1252
     },
     {
       "month": "2026-07",
-      "count": 234
+      "count": 208
     },
     {
       "month": "2026-08",
-      "count": 433
+      "count": 178
     },
     {
       "month": "2026-09",
-      "count": 309
+      "count": 125
     }
   ],
   "monthly_by_state": [
-    {
-      "month": "2005-01",
-      "repo": "pr-legislation",
-      "state": "PR",
-      "count": 1
-    },
-    {
-      "month": "2021-02",
-      "repo": "pr-legislation",
-      "state": "PR",
-      "count": 1
-    },
-    {
-      "month": "2021-10",
-      "repo": "pr-legislation",
-      "state": "PR",
-      "count": 1
-    },
-    {
-      "month": "2024-02",
-      "repo": "pr-legislation",
-      "state": "PR",
-      "count": 1
-    },
     {
       "month": "2024-03",
       "repo": "mn-legislation",
@@ -567,9 +527,9 @@
     },
     {
       "month": "2025-01",
-      "repo": "pr-legislation",
-      "state": "PR",
-      "count": 865
+      "repo": "ok-legislation",
+      "state": "OK",
+      "count": 2
     },
     {
       "month": "2025-01",
@@ -693,9 +653,9 @@
     },
     {
       "month": "2025-02",
-      "repo": "pr-legislation",
-      "state": "PR",
-      "count": 343
+      "repo": "ok-legislation",
+      "state": "OK",
+      "count": 3110
     },
     {
       "month": "2025-02",
@@ -807,9 +767,9 @@
     },
     {
       "month": "2025-03",
-      "repo": "pr-legislation",
-      "state": "PR",
-      "count": 352
+      "repo": "ok-legislation",
+      "state": "OK",
+      "count": 88
     },
     {
       "month": "2025-03",
@@ -915,9 +875,9 @@
     },
     {
       "month": "2025-04",
-      "repo": "pr-legislation",
-      "state": "PR",
-      "count": 386
+      "repo": "ok-legislation",
+      "state": "OK",
+      "count": 35
     },
     {
       "month": "2025-04",
@@ -1017,9 +977,9 @@
     },
     {
       "month": "2025-05",
-      "repo": "pr-legislation",
-      "state": "PR",
-      "count": 392
+      "repo": "ok-legislation",
+      "state": "OK",
+      "count": 17
     },
     {
       "month": "2025-05",
@@ -1089,12 +1049,6 @@
     },
     {
       "month": "2025-06",
-      "repo": "pr-legislation",
-      "state": "PR",
-      "count": 193
-    },
-    {
-      "month": "2025-06",
       "repo": "tn-legislation",
       "state": "TN",
       "count": 3
@@ -1155,12 +1109,6 @@
     },
     {
       "month": "2025-07",
-      "repo": "pr-legislation",
-      "state": "PR",
-      "count": 23
-    },
-    {
-      "month": "2025-07",
       "repo": "wi-legislation",
       "state": "WI",
       "count": 104
@@ -1212,12 +1160,6 @@
       "repo": "ny-legislation",
       "state": "NY",
       "count": 90
-    },
-    {
-      "month": "2025-08",
-      "repo": "pr-legislation",
-      "state": "PR",
-      "count": 290
     },
     {
       "month": "2025-08",
@@ -1287,12 +1229,6 @@
     },
     {
       "month": "2025-09",
-      "repo": "pr-legislation",
-      "state": "PR",
-      "count": 233
-    },
-    {
-      "month": "2025-09",
       "repo": "tn-legislation",
       "state": "TN",
       "count": 3
@@ -1350,12 +1286,6 @@
       "repo": "ny-legislation",
       "state": "NY",
       "count": 101
-    },
-    {
-      "month": "2025-10",
-      "repo": "pr-legislation",
-      "state": "PR",
-      "count": 288
     },
     {
       "month": "2025-10",
@@ -1443,12 +1373,6 @@
     },
     {
       "month": "2025-11",
-      "repo": "pr-legislation",
-      "state": "PR",
-      "count": 112
-    },
-    {
-      "month": "2025-11",
       "repo": "tn-legislation",
       "state": "TN",
       "count": 11
@@ -1524,12 +1448,6 @@
       "repo": "ny-legislation",
       "state": "NY",
       "count": 190
-    },
-    {
-      "month": "2025-12",
-      "repo": "pr-legislation",
-      "state": "PR",
-      "count": 96
     },
     {
       "month": "2025-12",
@@ -1722,12 +1640,6 @@
       "repo": "ny-legislation",
       "state": "NY",
       "count": 1092
-    },
-    {
-      "month": "2026-01",
-      "repo": "pr-legislation",
-      "state": "PR",
-      "count": 385
     },
     {
       "month": "2026-01",
@@ -1941,15 +1853,15 @@
     },
     {
       "month": "2026-02",
-      "repo": "or-legislation",
-      "state": "OR",
-      "count": 300
+      "repo": "ok-legislation",
+      "state": "OK",
+      "count": 2669
     },
     {
       "month": "2026-02",
-      "repo": "pr-legislation",
-      "state": "PR",
-      "count": 292
+      "repo": "or-legislation",
+      "state": "OR",
+      "count": 300
     },
     {
       "month": "2026-02",
@@ -2145,15 +2057,15 @@
     },
     {
       "month": "2026-03",
-      "repo": "or-legislation",
-      "state": "OR",
-      "count": 4
+      "repo": "ok-legislation",
+      "state": "OK",
+      "count": 31
     },
     {
       "month": "2026-03",
-      "repo": "pr-legislation",
-      "state": "PR",
-      "count": 205
+      "repo": "or-legislation",
+      "state": "OR",
+      "count": 4
     },
     {
       "month": "2026-03",
@@ -2343,9 +2255,9 @@
     },
     {
       "month": "2026-04",
-      "repo": "pr-legislation",
-      "state": "PR",
-      "count": 166
+      "repo": "ok-legislation",
+      "state": "OK",
+      "count": 46
     },
     {
       "month": "2026-04",
@@ -2469,9 +2381,9 @@
     },
     {
       "month": "2026-05",
-      "repo": "pr-legislation",
-      "state": "PR",
-      "count": 242
+      "repo": "ok-legislation",
+      "state": "OK",
+      "count": 8
     },
     {
       "month": "2026-05",
@@ -2571,12 +2483,6 @@
     },
     {
       "month": "2026-06",
-      "repo": "pr-legislation",
-      "state": "PR",
-      "count": 237
-    },
-    {
-      "month": "2026-06",
       "repo": "ri-legislation",
       "state": "RI",
       "count": 70
@@ -2636,12 +2542,6 @@
       "count": 68
     },
     {
-      "month": "2026-07",
-      "repo": "pr-legislation",
-      "state": "PR",
-      "count": 26
-    },
-    {
       "month": "2026-08",
       "repo": "ca-legislation",
       "state": "CA",
@@ -2673,12 +2573,6 @@
     },
     {
       "month": "2026-08",
-      "repo": "pr-legislation",
-      "state": "PR",
-      "count": 255
-    },
-    {
-      "month": "2026-08",
       "repo": "sc-legislation",
       "state": "SC",
       "count": 86
@@ -2706,12 +2600,6 @@
       "repo": "ny-legislation",
       "state": "NY",
       "count": 95
-    },
-    {
-      "month": "2026-09",
-      "repo": "pr-legislation",
-      "state": "PR",
-      "count": 184
     },
     {
       "month": "2026-09",
