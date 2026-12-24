@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T16:58:35Z",
+  "generated_at": "2026-12-24T16:49:55Z",
   "source": "https://chihacknight.github.io/govbot/",
   "rows": [
     {
@@ -168,6 +168,11 @@
       "count": 3011
     },
     {
+      "repo": "sc-legislation",
+      "state": "SC",
+      "count": 4046
+    },
+    {
       "repo": "sd-legislation",
       "state": "SD",
       "count": 666
@@ -221,7 +226,7 @@
   "monthly_totals": [
     {
       "month": "2024-03",
-      "count": 1
+      "count": 15
     },
     {
       "month": "2024-08",
@@ -241,27 +246,27 @@
     },
     {
       "month": "2024-12",
-      "count": 3702
+      "count": 4512
     },
     {
       "month": "2025-01",
-      "count": 22489
+      "count": 22856
     },
     {
       "month": "2025-02",
-      "count": 17098
+      "count": 17435
     },
     {
       "month": "2025-03",
-      "count": 8751
+      "count": 9016
     },
     {
       "month": "2025-04",
-      "count": 4713
+      "count": 5030
     },
     {
       "month": "2025-05",
-      "count": 2967
+      "count": 3115
     },
     {
       "month": "2025-06",
@@ -289,31 +294,31 @@
     },
     {
       "month": "2025-12",
-      "count": 4604
+      "count": 4931
     },
     {
       "month": "2026-01",
-      "count": 23198
+      "count": 23572
     },
     {
       "month": "2026-02",
-      "count": 20520
+      "count": 20825
     },
     {
       "month": "2026-03",
-      "count": 8345
+      "count": 8656
     },
     {
       "month": "2026-04",
-      "count": 4616
+      "count": 4861
     },
     {
       "month": "2026-05",
-      "count": 2809
+      "count": 2910
     },
     {
       "month": "2026-06",
-      "count": 1216
+      "count": 1252
     },
     {
       "month": "2026-07",
@@ -321,11 +326,11 @@
     },
     {
       "month": "2026-08",
-      "count": 92
+      "count": 178
     },
     {
       "month": "2026-09",
-      "count": 122
+      "count": 125
     }
   ],
   "monthly_by_state": [
@@ -334,6 +339,12 @@
       "repo": "mn-legislation",
       "state": "MN",
       "count": 1
+    },
+    {
+      "month": "2024-03",
+      "repo": "sc-legislation",
+      "state": "SC",
+      "count": 14
     },
     {
       "month": "2024-08",
@@ -400,6 +411,12 @@
       "repo": "nh-legislation",
       "state": "NH",
       "count": 13
+    },
+    {
+      "month": "2024-12",
+      "repo": "sc-legislation",
+      "state": "SC",
+      "count": 810
     },
     {
       "month": "2024-12",
@@ -502,6 +519,12 @@
       "repo": "ny-legislation",
       "state": "NY",
       "count": 8195
+    },
+    {
+      "month": "2025-01",
+      "repo": "sc-legislation",
+      "state": "SC",
+      "count": 367
     },
     {
       "month": "2025-01",
@@ -619,6 +642,12 @@
     },
     {
       "month": "2025-02",
+      "repo": "sc-legislation",
+      "state": "SC",
+      "count": 337
+    },
+    {
+      "month": "2025-02",
       "repo": "tn-legislation",
       "state": "TN",
       "count": 1913
@@ -721,6 +750,12 @@
     },
     {
       "month": "2025-03",
+      "repo": "sc-legislation",
+      "state": "SC",
+      "count": 265
+    },
+    {
+      "month": "2025-03",
       "repo": "tn-legislation",
       "state": "TN",
       "count": 607
@@ -817,6 +852,12 @@
     },
     {
       "month": "2025-04",
+      "repo": "sc-legislation",
+      "state": "SC",
+      "count": 317
+    },
+    {
+      "month": "2025-04",
       "repo": "tn-legislation",
       "state": "TN",
       "count": 538
@@ -904,6 +945,12 @@
       "repo": "ny-legislation",
       "state": "NY",
       "count": 1658
+    },
+    {
+      "month": "2025-05",
+      "repo": "sc-legislation",
+      "state": "SC",
+      "count": 148
     },
     {
       "month": "2025-05",
@@ -1369,6 +1416,12 @@
     },
     {
       "month": "2025-12",
+      "repo": "sc-legislation",
+      "state": "SC",
+      "count": 327
+    },
+    {
+      "month": "2025-12",
       "repo": "sd-legislation",
       "state": "SD",
       "count": 41
@@ -1558,6 +1611,12 @@
       "repo": "ri-legislation",
       "state": "RI",
       "count": 894
+    },
+    {
+      "month": "2026-01",
+      "repo": "sc-legislation",
+      "state": "SC",
+      "count": 374
     },
     {
       "month": "2026-01",
@@ -1771,6 +1830,12 @@
     },
     {
       "month": "2026-02",
+      "repo": "sc-legislation",
+      "state": "SC",
+      "count": 305
+    },
+    {
+      "month": "2026-02",
       "repo": "sd-legislation",
       "state": "SD",
       "count": 145
@@ -1963,6 +2028,12 @@
     },
     {
       "month": "2026-03",
+      "repo": "sc-legislation",
+      "state": "SC",
+      "count": 311
+    },
+    {
+      "month": "2026-03",
       "repo": "sd-legislation",
       "state": "SD",
       "count": 33
@@ -2143,6 +2214,12 @@
     },
     {
       "month": "2026-04",
+      "repo": "sc-legislation",
+      "state": "SC",
+      "count": 245
+    },
+    {
+      "month": "2026-04",
       "repo": "tn-legislation",
       "state": "TN",
       "count": 854
@@ -2257,6 +2334,12 @@
     },
     {
       "month": "2026-05",
+      "repo": "sc-legislation",
+      "state": "SC",
+      "count": 101
+    },
+    {
+      "month": "2026-05",
       "repo": "va-legislation",
       "state": "VA",
       "count": 8
@@ -2347,6 +2430,12 @@
     },
     {
       "month": "2026-06",
+      "repo": "sc-legislation",
+      "state": "SC",
+      "count": 36
+    },
+    {
+      "month": "2026-06",
       "repo": "va-legislation",
       "state": "VA",
       "count": 199
@@ -2424,6 +2513,12 @@
       "count": 26
     },
     {
+      "month": "2026-08",
+      "repo": "sc-legislation",
+      "state": "SC",
+      "count": 86
+    },
+    {
       "month": "2026-09",
       "repo": "il-legislation",
       "state": "IL",
@@ -2446,6 +2541,12 @@
       "repo": "ny-legislation",
       "state": "NY",
       "count": 95
+    },
+    {
+      "month": "2026-09",
+      "repo": "sc-legislation",
+      "state": "SC",
+      "count": 3
     }
   ],
   "trending_subjects": [
