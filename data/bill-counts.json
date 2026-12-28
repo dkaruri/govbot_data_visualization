@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T16:34:06Z",
+  "generated_at": "2026-12-28T20:17:38Z",
   "source": "https://chihacknight.github.io/govbot/",
   "rows": [
     {
@@ -168,6 +168,11 @@
       "count": 304
     },
     {
+      "repo": "ri-legislation",
+      "state": "RI",
+      "count": 3011
+    },
+    {
       "repo": "sc-legislation",
       "state": "SC",
       "count": 4046
@@ -298,27 +303,27 @@
     },
     {
       "month": "2026-01",
-      "count": 22678
+      "count": 23572
     },
     {
       "month": "2026-02",
-      "count": 22412
+      "count": 23494
     },
     {
       "month": "2026-03",
-      "count": 8106
+      "count": 8687
     },
     {
       "month": "2026-04",
-      "count": 4727
+      "count": 4907
     },
     {
       "month": "2026-05",
-      "count": 2714
+      "count": 2918
     },
     {
       "month": "2026-06",
-      "count": 1182
+      "count": 1252
     },
     {
       "month": "2026-07",
@@ -1638,6 +1643,12 @@
     },
     {
       "month": "2026-01",
+      "repo": "ri-legislation",
+      "state": "RI",
+      "count": 894
+    },
+    {
+      "month": "2026-01",
       "repo": "sc-legislation",
       "state": "SC",
       "count": 374
@@ -1854,6 +1865,12 @@
     },
     {
       "month": "2026-02",
+      "repo": "ri-legislation",
+      "state": "RI",
+      "count": 1082
+    },
+    {
+      "month": "2026-02",
       "repo": "sc-legislation",
       "state": "SC",
       "count": 305
@@ -2052,6 +2069,12 @@
     },
     {
       "month": "2026-03",
+      "repo": "ri-legislation",
+      "state": "RI",
+      "count": 581
+    },
+    {
+      "month": "2026-03",
       "repo": "sc-legislation",
       "state": "SC",
       "count": 311
@@ -2238,6 +2261,12 @@
     },
     {
       "month": "2026-04",
+      "repo": "ri-legislation",
+      "state": "RI",
+      "count": 180
+    },
+    {
+      "month": "2026-04",
       "repo": "sc-legislation",
       "state": "SC",
       "count": 245
@@ -2358,6 +2387,12 @@
     },
     {
       "month": "2026-05",
+      "repo": "ri-legislation",
+      "state": "RI",
+      "count": 204
+    },
+    {
+      "month": "2026-05",
       "repo": "sc-legislation",
       "state": "SC",
       "count": 101
@@ -2445,6 +2480,12 @@
       "repo": "ny-legislation",
       "state": "NY",
       "count": 254
+    },
+    {
+      "month": "2026-06",
+      "repo": "ri-legislation",
+      "state": "RI",
+      "count": 70
     },
     {
       "month": "2026-06",
