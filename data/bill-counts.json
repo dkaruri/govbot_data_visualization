@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T20:17:38Z",
+  "generated_at": "2026-12-29T17:36:30Z",
   "source": "https://chihacknight.github.io/govbot/",
   "rows": [
     {
@@ -208,11 +208,6 @@
       "count": 1718
     },
     {
-      "repo": "wa-legislation",
-      "state": "WA",
-      "count": 3411
-    },
-    {
       "repo": "wi-legislation",
       "state": "WI",
       "count": 2751
@@ -251,23 +246,23 @@
     },
     {
       "month": "2024-12",
-      "count": 4512
+      "count": 4225
     },
     {
       "month": "2025-01",
-      "count": 22858
+      "count": 21695
     },
     {
       "month": "2025-02",
-      "count": 20545
+      "count": 20093
     },
     {
       "month": "2025-03",
-      "count": 9104
+      "count": 9017
     },
     {
       "month": "2025-04",
-      "count": 5065
+      "count": 4979
     },
     {
       "month": "2025-05",
@@ -299,19 +294,19 @@
     },
     {
       "month": "2025-12",
-      "count": 4931
+      "count": 4636
     },
     {
       "month": "2026-01",
-      "count": 23572
+      "count": 22676
     },
     {
       "month": "2026-02",
-      "count": 23494
+      "count": 23385
     },
     {
       "month": "2026-03",
-      "count": 8687
+      "count": 8651
     },
     {
       "month": "2026-04",
@@ -430,12 +425,6 @@
       "count": 63
     },
     {
-      "month": "2024-12",
-      "repo": "wa-legislation",
-      "state": "WA",
-      "count": 287
-    },
-    {
       "month": "2025-01",
       "repo": "ak-legislation",
       "state": "AK",
@@ -548,12 +537,6 @@
       "repo": "vt-legislation",
       "state": "VT",
       "count": 211
-    },
-    {
-      "month": "2025-01",
-      "repo": "wa-legislation",
-      "state": "WA",
-      "count": 1163
     },
     {
       "month": "2025-01",
@@ -677,12 +660,6 @@
     },
     {
       "month": "2025-02",
-      "repo": "wa-legislation",
-      "state": "WA",
-      "count": 452
-    },
-    {
-      "month": "2025-02",
       "repo": "wi-legislation",
       "state": "WI",
       "count": 193
@@ -791,12 +768,6 @@
     },
     {
       "month": "2025-03",
-      "repo": "wa-legislation",
-      "state": "WA",
-      "count": 87
-    },
-    {
-      "month": "2025-03",
       "repo": "wi-legislation",
       "state": "WI",
       "count": 155
@@ -896,12 +867,6 @@
       "repo": "vt-legislation",
       "state": "VT",
       "count": 92
-    },
-    {
-      "month": "2025-04",
-      "repo": "wa-legislation",
-      "state": "WA",
-      "count": 86
     },
     {
       "month": "2025-04",
@@ -1481,12 +1446,6 @@
     },
     {
       "month": "2025-12",
-      "repo": "wa-legislation",
-      "state": "WA",
-      "count": 295
-    },
-    {
-      "month": "2025-12",
       "repo": "wi-legislation",
       "state": "WI",
       "count": 245
@@ -1676,12 +1635,6 @@
       "repo": "vt-legislation",
       "state": "VT",
       "count": 543
-    },
-    {
-      "month": "2026-01",
-      "repo": "wa-legislation",
-      "state": "WA",
-      "count": 896
     },
     {
       "month": "2026-01",
@@ -1901,12 +1854,6 @@
     },
     {
       "month": "2026-02",
-      "repo": "wa-legislation",
-      "state": "WA",
-      "count": 109
-    },
-    {
-      "month": "2026-02",
       "repo": "wi-legislation",
       "state": "WI",
       "count": 289
@@ -2102,12 +2049,6 @@
       "repo": "vt-legislation",
       "state": "VT",
       "count": 65
-    },
-    {
-      "month": "2026-03",
-      "repo": "wa-legislation",
-      "state": "WA",
-      "count": 36
     },
     {
       "month": "2026-03",
