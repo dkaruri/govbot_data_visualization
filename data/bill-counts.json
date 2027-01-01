@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T17:32:35Z",
+  "generated_at": "2027-01-01T17:48:10Z",
   "source": "https://chihacknight.github.io/govbot/",
   "rows": [
     {
@@ -153,14 +153,14 @@
       "count": 27
     },
     {
-      "repo": "ny-legislation",
-      "state": "NY",
-      "count": 25503
-    },
-    {
       "repo": "or-legislation",
       "state": "OR",
       "count": 304
+    },
+    {
+      "repo": "pr-legislation",
+      "state": "PR",
+      "count": 5569
     },
     {
       "repo": "ri-legislation",
@@ -225,6 +225,22 @@
   ],
   "monthly_totals": [
     {
+      "month": "2005-01",
+      "count": 1
+    },
+    {
+      "month": "2021-02",
+      "count": 1
+    },
+    {
+      "month": "2021-10",
+      "count": 1
+    },
+    {
+      "month": "2024-02",
+      "count": 1
+    },
+    {
       "month": "2024-03",
       "count": 15
     },
@@ -250,90 +266,114 @@
     },
     {
       "month": "2025-01",
-      "count": 22856
+      "count": 15526
     },
     {
       "month": "2025-02",
-      "count": 17435
+      "count": 13909
     },
     {
       "month": "2025-03",
-      "count": 9016
+      "count": 6532
     },
     {
       "month": "2025-04",
-      "count": 5030
+      "count": 3765
     },
     {
       "month": "2025-05",
-      "count": 3115
+      "count": 1849
     },
     {
       "month": "2025-06",
-      "count": 1022
+      "count": 583
     },
     {
       "month": "2025-07",
-      "count": 250
+      "count": 198
     },
     {
       "month": "2025-08",
-      "count": 954
+      "count": 1154
     },
     {
       "month": "2025-09",
-      "count": 748
+      "count": 818
     },
     {
       "month": "2025-10",
-      "count": 1370
+      "count": 1557
     },
     {
       "month": "2025-11",
-      "count": 1146
+      "count": 1122
     },
     {
       "month": "2025-12",
-      "count": 4931
+      "count": 4837
     },
     {
       "month": "2026-01",
-      "count": 23572
+      "count": 22865
     },
     {
       "month": "2026-02",
-      "count": 20825
+      "count": 20387
     },
     {
       "month": "2026-03",
-      "count": 8656
+      "count": 7842
     },
     {
       "month": "2026-04",
-      "count": 4861
+      "count": 3800
     },
     {
       "month": "2026-05",
-      "count": 2910
+      "count": 1756
     },
     {
       "month": "2026-06",
-      "count": 1252
+      "count": 1235
     },
     {
       "month": "2026-07",
-      "count": 208
+      "count": 166
     },
     {
       "month": "2026-08",
-      "count": 178
+      "count": 407
     },
     {
       "month": "2026-09",
-      "count": 125
+      "count": 214
     }
   ],
   "monthly_by_state": [
+    {
+      "month": "2005-01",
+      "repo": "pr-legislation",
+      "state": "PR",
+      "count": 1
+    },
+    {
+      "month": "2021-02",
+      "repo": "pr-legislation",
+      "state": "PR",
+      "count": 1
+    },
+    {
+      "month": "2021-10",
+      "repo": "pr-legislation",
+      "state": "PR",
+      "count": 1
+    },
+    {
+      "month": "2024-02",
+      "repo": "pr-legislation",
+      "state": "PR",
+      "count": 1
+    },
     {
       "month": "2024-03",
       "repo": "mn-legislation",
@@ -516,9 +556,9 @@
     },
     {
       "month": "2025-01",
-      "repo": "ny-legislation",
-      "state": "NY",
-      "count": 8195
+      "repo": "pr-legislation",
+      "state": "PR",
+      "count": 865
     },
     {
       "month": "2025-01",
@@ -636,9 +676,9 @@
     },
     {
       "month": "2025-02",
-      "repo": "ny-legislation",
-      "state": "NY",
-      "count": 3869
+      "repo": "pr-legislation",
+      "state": "PR",
+      "count": 343
     },
     {
       "month": "2025-02",
@@ -744,9 +784,9 @@
     },
     {
       "month": "2025-03",
-      "repo": "ny-legislation",
-      "state": "NY",
-      "count": 2836
+      "repo": "pr-legislation",
+      "state": "PR",
+      "count": 352
     },
     {
       "month": "2025-03",
@@ -846,9 +886,9 @@
     },
     {
       "month": "2025-04",
-      "repo": "ny-legislation",
-      "state": "NY",
-      "count": 1651
+      "repo": "pr-legislation",
+      "state": "PR",
+      "count": 386
     },
     {
       "month": "2025-04",
@@ -942,9 +982,9 @@
     },
     {
       "month": "2025-05",
-      "repo": "ny-legislation",
-      "state": "NY",
-      "count": 1658
+      "repo": "pr-legislation",
+      "state": "PR",
+      "count": 392
     },
     {
       "month": "2025-05",
@@ -1008,9 +1048,9 @@
     },
     {
       "month": "2025-06",
-      "repo": "ny-legislation",
-      "state": "NY",
-      "count": 632
+      "repo": "pr-legislation",
+      "state": "PR",
+      "count": 193
     },
     {
       "month": "2025-06",
@@ -1068,9 +1108,9 @@
     },
     {
       "month": "2025-07",
-      "repo": "ny-legislation",
-      "state": "NY",
-      "count": 75
+      "repo": "pr-legislation",
+      "state": "PR",
+      "count": 23
     },
     {
       "month": "2025-07",
@@ -1122,9 +1162,9 @@
     },
     {
       "month": "2025-08",
-      "repo": "ny-legislation",
-      "state": "NY",
-      "count": 90
+      "repo": "pr-legislation",
+      "state": "PR",
+      "count": 290
     },
     {
       "month": "2025-08",
@@ -1188,9 +1228,9 @@
     },
     {
       "month": "2025-09",
-      "repo": "ny-legislation",
-      "state": "NY",
-      "count": 163
+      "repo": "pr-legislation",
+      "state": "PR",
+      "count": 233
     },
     {
       "month": "2025-09",
@@ -1248,9 +1288,9 @@
     },
     {
       "month": "2025-10",
-      "repo": "ny-legislation",
-      "state": "NY",
-      "count": 101
+      "repo": "pr-legislation",
+      "state": "PR",
+      "count": 288
     },
     {
       "month": "2025-10",
@@ -1332,9 +1372,9 @@
     },
     {
       "month": "2025-11",
-      "repo": "ny-legislation",
-      "state": "NY",
-      "count": 136
+      "repo": "pr-legislation",
+      "state": "PR",
+      "count": 112
     },
     {
       "month": "2025-11",
@@ -1410,9 +1450,9 @@
     },
     {
       "month": "2025-12",
-      "repo": "ny-legislation",
-      "state": "NY",
-      "count": 190
+      "repo": "pr-legislation",
+      "state": "PR",
+      "count": 96
     },
     {
       "month": "2025-12",
@@ -1602,9 +1642,9 @@
     },
     {
       "month": "2026-01",
-      "repo": "ny-legislation",
-      "state": "NY",
-      "count": 1092
+      "repo": "pr-legislation",
+      "state": "PR",
+      "count": 385
     },
     {
       "month": "2026-01",
@@ -1812,15 +1852,15 @@
     },
     {
       "month": "2026-02",
-      "repo": "ny-legislation",
-      "state": "NY",
-      "count": 730
-    },
-    {
-      "month": "2026-02",
       "repo": "or-legislation",
       "state": "OR",
       "count": 300
+    },
+    {
+      "month": "2026-02",
+      "repo": "pr-legislation",
+      "state": "PR",
+      "count": 292
     },
     {
       "month": "2026-02",
@@ -2010,15 +2050,15 @@
     },
     {
       "month": "2026-03",
-      "repo": "ny-legislation",
-      "state": "NY",
-      "count": 1019
-    },
-    {
-      "month": "2026-03",
       "repo": "or-legislation",
       "state": "OR",
       "count": 4
+    },
+    {
+      "month": "2026-03",
+      "repo": "pr-legislation",
+      "state": "PR",
+      "count": 205
     },
     {
       "month": "2026-03",
@@ -2202,9 +2242,9 @@
     },
     {
       "month": "2026-04",
-      "repo": "ny-legislation",
-      "state": "NY",
-      "count": 1227
+      "repo": "pr-legislation",
+      "state": "PR",
+      "count": 166
     },
     {
       "month": "2026-04",
@@ -2322,9 +2362,9 @@
     },
     {
       "month": "2026-05",
-      "repo": "ny-legislation",
-      "state": "NY",
-      "count": 1396
+      "repo": "pr-legislation",
+      "state": "PR",
+      "count": 242
     },
     {
       "month": "2026-05",
@@ -2418,9 +2458,9 @@
     },
     {
       "month": "2026-06",
-      "repo": "ny-legislation",
-      "state": "NY",
-      "count": 254
+      "repo": "pr-legislation",
+      "state": "PR",
+      "count": 237
     },
     {
       "month": "2026-06",
@@ -2478,9 +2518,9 @@
     },
     {
       "month": "2026-07",
-      "repo": "ny-legislation",
-      "state": "NY",
-      "count": 68
+      "repo": "pr-legislation",
+      "state": "PR",
+      "count": 26
     },
     {
       "month": "2026-08",
@@ -2508,9 +2548,9 @@
     },
     {
       "month": "2026-08",
-      "repo": "ny-legislation",
-      "state": "NY",
-      "count": 26
+      "repo": "pr-legislation",
+      "state": "PR",
+      "count": 255
     },
     {
       "month": "2026-08",
@@ -2538,9 +2578,9 @@
     },
     {
       "month": "2026-09",
-      "repo": "ny-legislation",
-      "state": "NY",
-      "count": 95
+      "repo": "pr-legislation",
+      "state": "PR",
+      "count": 184
     },
     {
       "month": "2026-09",
